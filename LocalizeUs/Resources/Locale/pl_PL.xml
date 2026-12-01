@@ -2368,4 +2368,27 @@ Jeśli będziesz w błędzie, ty zostaniesz wyrzucony.</string>
   <string name="Cosmetic.skin_vampire">Vam Szycie Odebrać</string>
   <string name="Cosmetic.skin_w21_elf">Pomocnik Grubego </string>
   <string name="Cosmetic.skin_w21_msclaus">Pani Mikołajczykówna</string>
+  <string name="Cosmetic.skin_witch">Kapryśna Wiedźma</string>
+  <string name="Cosmetic.pet_frankendog">Pies Pana Franka</string>
+  <string name="Cosmetic.hat_mohawk_bubblegum">Irokez - Guma Balonowa</string>
+  <string name="Cosmetic.hat_pkHW01_PlagueHat">Splagowany</string>
+  <string name="PSEULA_SIEA">Zakup i użytek przedmiotów podlega Warunkom Korzystania z Sieci oraz Umowy Użytkownika. Ta usługa została udostępniona przez Sony Interactive Entertainment America.</string>
+  <string name="PSEULA_SIEE">Wszelkie przedmioty bądź treści zakupione w grze będą wykupione od Sony Interactive Entertainment Network Europe Limited ("SIENE") i będą podlegać Warunkom Korzystania PlayStation™Network oraz Umowy Użytkownika które są dostępne na PlayStation™Store. Prosimy o sprawdzenie praw użytkowania dla każdego zakupu gdyż mogą się one różnić w zależności od przedmiotu. O ile nie wskazano inaczej, każde treści dostępne w dowolnym sklepie wewnątrz gry posiadają tą samą kategorię wiekową jak w grze.</string>
+  <string name="Cosmetic.hat_pk05_RHM">Cylinder Praworęcznego</string>
+  <string name="Cosmetic.skin_w21_deer">Je Leń</string>
+  <string name="Cosmetic.skin_w21_nutcracker">Dziadek do Orzechów</string>
+  <string name="Cosmetic.skin_w21_santa">A ooooto Mikołaj!</string>
+  <string name="Cosmetic.skin_w21_snowmate">Zmarznięty Braciak</string>
+  <string name="Cosmetic.hat_w21_snowman">Nie kładź Cylindra na Bałwana</string>
+  <string name="Cosmetic.hat_w21_gingerbread">Piernigant</string>
+  <string name="Cosmetic.hat_w21_holly">Ostrokrzewiasty Liść</string>
+  <string name="Cosmetic.hat_w21_krampus">Krampus</string>
+  <string name="Cosmetic.hat_w21_log">Polano do Pieca</string>
+  <string name="Cosmetic.hat_w21_mistletoe">Pocałujta mnie wreszcie</string>
+  <string name="Cosmetic.hat_w21_mittens">Pudrowe Łapawice </string>
+  <string name="Cosmetic.hat_w21_nutcracker">Ożesz ty!</string>
+  <string name="Cosmetic.hat_w21_pinecone">Szyszka z głowy Ci spadła</string>
+  <string name="Cosmetic.hat_w21_winterpuff">Kizi-mizi</string>
+  <string name="Cosmetic.hat_w21_snowflake">Korona Śniegu</string>
+  <string name="Cosmetic.visor_w21_carrot">Marchwiowy Nos</string>
 </resources>
