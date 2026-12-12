@@ -1,3 +1,5 @@
+using System.Globalization;
+using System.Text;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using Reactor.Localization;
 using Reactor.Utilities;
@@ -44,16 +46,20 @@ public class CustomLocalizationProvider : LocalizationProvider
         {
             LocalizeUsPlugin.Culture = new(culture);
         }
-        /*var sBuilder = new StringBuilder();
-        sBuilder.AppendLine($"<?xml version='1.0' encoding='UTF-8'?>");
-        sBuilder.AppendLine($"<resources>");
-        foreach (var stringName in TranslationController.Instance.currentLanguage.AllStrings)
+
+        if (LocalizeUsPlugin.CreateBaseXmlFiles.Value)
         {
-            var value = stringName.Value.Replace("<", "{").Replace(">", "}").Replace("&", "{and}");
-            sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\">{value}</string>");
+            var sBuilder = new StringBuilder();
+            sBuilder.AppendLine($"<?xml version='1.0' encoding='UTF-8'?>");
+            sBuilder.AppendLine($"<resources>");
+            foreach (var stringName in TranslationController.Instance.currentLanguage.AllStrings)
+            {
+                var value = stringName.Value.Replace("<", "{").Replace(">", "}").Replace("&", "{and}");
+                sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\">{value}</string>");
+            }
+            sBuilder.AppendLine($"</resources>");
+            Directory.CreateDirectory(Path.Combine(BepInEx.Paths.BepInExRootPath, "LuLocale"));
+            File.WriteAllText(Path.Combine(BepInEx.Paths.BepInExRootPath, "LuLocale", CustomLocale.LangList[(ExtendedLangs)newLanguage]), sBuilder.ToString());
         }
-        sBuilder.AppendLine($"</resources>");
-        Directory.CreateDirectory(Path.Combine(BepInEx.Paths.BepInExRootPath, "LuLocale"));
-        File.WriteAllText(Path.Combine(BepInEx.Paths.BepInExRootPath, "LuLocale", CustomLocale.LangList[(ExtendedLangs)newLanguage]), sBuilder.ToString());*/
     }
 }

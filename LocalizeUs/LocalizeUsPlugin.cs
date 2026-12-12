@@ -1,8 +1,10 @@
 ﻿using System.Globalization;
 using BepInEx;
+using BepInEx.Configuration;
 using BepInEx.Unity.IL2CPP;
 using HarmonyLib;
 using Il2CppInterop.Runtime.Injection;
+using MonoMod.Utils;
 using Reactor;
 using Reactor.Utilities;
 
@@ -23,29 +25,47 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
     }
 
     public Harmony Harmony { get; } = new(Id);
+    public static ConfigEntry<bool> LoadRightToLeftLanguages { get; private set; }
+    public static ConfigEntry<bool> CreateBaseXmlFiles { get; private set; }
 
+    internal static readonly LanguagePack[] Languages =
+    [
+        new(ExtendedLangs.Polish, 10000, "Polish", "Polski", false),
+        new(ExtendedLangs.Turkish, 10001, "Turkish", "Türkçe", false),
+        new(ExtendedLangs.Swedish, 10002, "Swedish", "Svenska", false),
+        new(ExtendedLangs.Lithuanian, 10003, "Lithuanian", "Lietuvių", false),
+        new(ExtendedLangs.Czech, 10004, "Czech", "Čeština", false),
+        new(ExtendedLangs.LiteraryChinese, 10005, "Literary Chinese", "文言文", false),
+        new(ExtendedLangs.Greek, 10006, "Greek", "ελληνικά", false),
+        new(ExtendedLangs.Arabic, 10007, "Arabic", "العربية", true),
+        new(ExtendedLangs.Hebrew, 10008, "Hebrew", "עִבְרִית", true),
+        ];
+
+    public static LanguagePack[] GetValidLanguages()
+    {
+        return Languages.Where(x => !x.RightToLeft || LoadRightToLeftLanguages.Value).ToArray();
+    }
+    
     public override void Load()
     {
-        EnumInjector.InjectEnumValues<StringNames>(new Dictionary<string, object>
+        LoadRightToLeftLanguages = Config.Bind("Testing", "LoadRightToLeftLanguages", false,
+            "If enabled, languages like Arabic or Hebrew will be loaded in.");
+        CreateBaseXmlFiles = Config.Bind("Testing", "CreateBaseXmlFiles", false,
+            "If enabled, as languages are loaded, their XML files will be created.");
+        var langNames = new Dictionary<string, object>();
+        var supportedLangs = new Dictionary<string, object>();
+        foreach (var pack in GetValidLanguages())
         {
-            { "LangPolish", 10000 }, { "LangTurkish", 10001 }, { "LangSwedish", 10002 }, { "LangLithuanian", 10003 },
-            { "LangCzech", 10004 },
-            { "LangLiteraryChinese", 10005 },
-            { "LangGreek", 10006 },
-            { "LangArabic", 10007 },
-            { "LangHebrew", 10008 }
-        });
-        EnumInjector.InjectEnumValues<SupportedLangs>(new Dictionary<string, object>
-        {
-            { "Polish", (int)ExtendedLangs.Polish }, { "Turkish", (int)ExtendedLangs.Turkish },
-            { "Swedish", (int)ExtendedLangs.Swedish }, { "Lithuanian", (int)ExtendedLangs.Lithuanian },
-            { "Czech", (int)ExtendedLangs.Czech }, { "LiteraryChinese", (int)ExtendedLangs.LiteraryChinese },
-            { "Greek", (int)ExtendedLangs.Greek }, { "Arabic", (int)ExtendedLangs.Arabic },
-            { "Hebrew", (int)ExtendedLangs.Hebrew }
-        });
+            langNames.Add("Lang" + pack.LanguageName.Replace(" ", string.Empty), pack.StringNameId);
+            supportedLangs.Add(pack.LanguageName.Replace(" ", string.Empty), (int)pack.LangEnum);
+        }
+        EnumInjector.InjectEnumValues<StringNames>(langNames);
+        EnumInjector.InjectEnumValues<SupportedLangs>(supportedLangs);
         ReactorCredits.Register<LocalizeUsPlugin>(location =>
             location == ReactorCredits.Location.MainMenu || location == ReactorCredits.Location.PingTracker);
 
         Harmony.PatchAll();
     }
 }
+
+public sealed record LanguagePack(ExtendedLangs LangEnum, int StringNameId, string EnglishTitle, string LanguageName, bool RightToLeft);

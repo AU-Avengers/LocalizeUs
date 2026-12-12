@@ -34,15 +34,10 @@ public static class TranslationControllerRegisterPatch
     [HarmonyPrefix]
     public static void InitPrefix(TranslationController __instance)
     {
-        AddLangSet(ExtendedLangs.Polish, "Polski", "Polish");
-        AddLangSet(ExtendedLangs.Turkish, "Türkçe", "Turkish");
-        AddLangSet(ExtendedLangs.Swedish, "Svenska", "Swedish");
-        AddLangSet(ExtendedLangs.Lithuanian, "Lietuvių", "Lithuanian");
-        AddLangSet(ExtendedLangs.Czech, "Čeština", "Czech");
-        AddLangSet(ExtendedLangs.LiteraryChinese, "文言文", "Literary Chinese");
-        AddLangSet(ExtendedLangs.Greek, "ελληνικά", "Greek");
-        AddLangSet(ExtendedLangs.Arabic, "العربية", "Modern Arabic");
-        AddLangSet(ExtendedLangs.Hebrew, "עִבְרִית", "Modern Hebrew");
+        foreach (var pack in LocalizeUsPlugin.GetValidLanguages())
+        {
+            AddLangSet(pack.LangEnum, pack.LanguageName, pack.EnglishTitle);
+        }
     }
 
 [HarmonyPatch(typeof(TranslationController), nameof(TranslationController.SetLanguage))]

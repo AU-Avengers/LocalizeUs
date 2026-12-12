@@ -1,5 +1,3 @@
-using System.Collections.Generic;
-
 namespace RTLTMPro
 {
     public static class GlyphFixer
