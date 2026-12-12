@@ -22,6 +22,7 @@ public static class TmpAwakePatch
     public static TMP_FontAsset BarlowBlackTmp;
     public static TMP_FontAsset NotoSansArabicTmp;
     private static bool _fallbackRegistered;
+    private static bool _vcrFallbackRegistered;
 
     [HarmonyPatch(typeof(TextMeshPro), nameof(TextMeshPro.Awake))]
     [HarmonyPostfix]
@@ -60,7 +61,7 @@ public static class TmpAwakePatch
         if (!VcrRegTmp)
         {
             VcrRegTmp = LoadFontFromResources("LocalizeUs.Resources.marisas-vcr-osd-mono-faithful-32x.ttf")!;
-            VcrRegTmp.name = "Marisa's VCR OSD Mono 32x (Custom)";
+            VcrRegTmp.name = "Marisa's VCR OSD Mono Faithful (Custom)";
         }
         if (!BarlowRegTmp)
         {
@@ -121,8 +122,18 @@ public static class TmpAwakePatch
         }
         else if (__instance.font.name == "VCR SDF")
         {
-            RegisterFallback(__instance.font, VcrRegTmp);
-            VcrRegTmp.fontWeightTable = __instance.font.fontWeightTable;
+            if (!_vcrFallbackRegistered)
+            {
+                VcrRegTmp.fontWeightTable = __instance.font.fontWeightTable;
+                var regMat = VcrRegTmp.material;
+                regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 25f);
+                regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 1f);
+                _vcrFallbackRegistered = true;
+                __instance.UpdateMeshPadding();
+            }
+            __instance.font = VcrRegTmp;
+            // __instance.font.fontWeightTable = VcrRegTmp.fontWeightTable;
+            // RegisterFallback(__instance.font, VcrRegTmp);
         }
         else if (__instance.font.name == "Barlow-BoldItalic Masked" || __instance.font.name == "Barlow-BoldItalic SDF")
         {
