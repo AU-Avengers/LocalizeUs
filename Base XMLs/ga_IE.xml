@@ -253,7 +253,7 @@ Mura bhfuil eolas a dhóthain ann, is féidir leis an gCriú léim thar an bpró
 
 
 
- AN LÍON CRUINNITHE ÉIGEANDÁLA ATÁ FÁGTHA AG LOINGSEOIR {0}</string>
+ CRUINNIÚ ÉIGEANDÁLA ATÁ FANTA AG LOINGSEOIR {0}</string>
 <string name="EmergencyNotReady">CAITHFIDH AN CRIÚ FANACHT
 
 
@@ -968,7 +968,7 @@ Ní mór duit cuntas Among Us a fháil chun imirt ar líne.</string>
 <string name="PSNErrorSessionFailed">Tharla rud eicint as bealach sa séisiún cluiche seo</string>
 <string name="PSNErrorSessionJoinFailed">Theip ar dhul isteach sa séisiún cluiche</string>
 <string name="PSNErrorSessionGetInfoFailed">Theip ar shonraí séisiún cluiche a fháil</string>
-<string name="PSNErrorPSNConnectionLost">Ceangal le PlayStation™Network caillte</string>
+<string name="PSNErrorPSNConnectionLost">Ceangal le seirbhísí PlayStation® caillte</string>
 <string name="PSNErrorUserSignedOut">Shínigh an t-úsáideoir amach</string>
 <string name="CrossPlayTitle">Trasimirt</string>
 <string name="CrossPlayAllPlatforms">Chuile Ardáin</string>
@@ -2977,4 +2977,49 @@ Má tá dul amú ort, eisteilgfear tusa.</string>
 <string name="MatchInfoGuideTitle">Treoir Eolais an Chluiche</string>
 <string name="MatchInfoGuidePlayersLabel">Imreoirí</string>
 <string name="MatchInfoGuideNoRolesMessage">Níl Aon Ról Curtha i bhFeidhm</string>
+<string name="Cosmetic.visor_impostorShine">Go hIomlán Soineanta</string>
+<string name="RedeemCodeLabel">Faigh Duais</string>
+<string name="CodeLengthLabel">Cuir isteach do chód fuascailte 14 carachtar:</string>
+<string name="CodeErrorLabel">Níor thángthas ar an gcód a cuireadh isteach. Cinntigh gur cuireadh isteach i gceart é, le do thoil.</string>
+<string name="CodeAlreadyRedeemedLabel">Tá an cód fuascailte a chuir tú isteach tar éis a bheith fuascailte ag cuntas eile.</string>
+<string name="CodeRedeemPopupLabel">{0} fuascailte! Cuireadh an t-earra le d'fhardal.</string>
+<string name="SpiritGuideRole">Taibhse Idirghabhála</string>
+<string name="SpiritGuideAbility">Fág Teachtaireacht</string>
+<string name="SpiritGuideBlurb">Seol teachtaireachtaí chuig Loingseoirí atá fós ina mbeatha.</string>
+<string name="SpiritGuideBlurbMed">Seol teachtaireachtaí chuig Loingseoirí atá fós ina mbeatha.</string>
+<string name="SpiritGuideBlurbLong">Seol teachtaireachtaí chuig Loingseoirí atá fós ina mbeatha.</string>
+<string name="SpiritGuideCooldown">Aga Athnuachana Fágtha na dTeachtaireachtaí</string>
+<string name="SpiritGuideAbilityCancel">Cealaigh</string>
+<string name="SpiritGuideAbilitySend">Seol Teachtaireacht</string>
+<string name="SpiritGuideAbilityRefresh">Athnuaigh</string>
+<string name="StatsSpiritGuideSentMessage">Teachtaireachtaí a sheol an Taibhse Idirghabhála:</string>
+<string name="RolesHelp_SpiritGuide_01">Taibhse Loingseora is ea an Taibhse Idirghabhála a bhfuil ceamra aige ar féidir leis íomhánna uathúla a sheoladh chucu siúd atá ina mbeatha.</string>
+<string name="RolesHelp_SpiritGuide_02">Úsáid na híomhánna chun eolas tábhachtach a thabhairt do na loingseoirí - eolas cosúil le cé a mharaigh thú agus cá bhfuil siad ag rith!</string>
+<string name="QCInfluencerMessage">Tá teachtaireacht faighte agam ó Thaibhse Idirghabhála</string>
+<string name="QCBecauseInfluencer">Ó theachtaireacht Taibhse Idirghabhála a fuair mé an t-eolas seo.</string>
+<string name="QCAnyInfluencerMessage">Aon teachtaireachtaí ó Thaibhsí Idirghabhála?</string>
+<string name="QCInfluencers">An bhfuil na Taibhsí Idirghabhála linn?</string>
+<string name="HorseModeToggle">Capaill?</string>
+<string name="MatchInfoGuideRoleChance">{0} faoi {1}%</string>
+<string name="Cosmetic.hat_atla_aang">Tatú Aang</string>
+<string name="Cosmetic.skin_atla_aang">Róbaí Aang</string>
+<string name="Cosmetic.hat_atla_katara">Trilseáin Katara</string>
+<string name="Cosmetic.skin_atla_katara">Ionar Katara</string>
+<string name="Cosmetic.hat_atla_zuko">Gruaig Zuko</string>
+<string name="Cosmetic.visor_atla_zuko">Colm Zuko</string>
+<string name="Cosmetic.skin_atla_zuko">Róbaí Zuko</string>
+<string name="Cosmetic.hat_atla_sokka">Gruaig Sokka</string>
+<string name="Cosmetic.skin_atla_sokka">Feisteas Sokka</string>
+<string name="Cosmetic.hat_atla_toph">Gruaig Toph</string>
+<string name="Cosmetic.skin_atla_toph">Feisteas Toph</string>
+<string name="Cosmetic.hat_atla_tagah">Trilseán Tagah</string>
+<string name="Cosmetic.visor_atla_tagah">Féasóg Tagah</string>
+<string name="Cosmetic.skin_atla_tagah">Feisteas Tagah</string>
+<string name="Cosmetic.pet_atla_momo">Momo</string>
+<string name="Cosmetic.pet_atla_appa">Appa</string>
+<string name="Cosmetic.nameplate_atla_fire">Tír na Tine</string>
+<string name="Cosmetic.nameplate_atla_air">Tír an Aeir</string>
+<string name="Cosmetic.nameplate_atla_earth">Tír na Talún</string>
+<string name="Cosmetic.nameplate_atla_water">Tír an Uisce</string>
+<string name="Cosmetic.visor_2027nye">Athbhliain 2027</string>
 </resources>

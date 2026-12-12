@@ -770,7 +770,7 @@
 <string name="QCLobbyLessLongTasks">Меньше долгих заданий?</string>
 <string name="QCLobbyMoreShortTasks">Больше быстрых заданий?</string>
 <string name="QCLobbyLessShortTasks">Меньше быстрых заданий?</string>
-<string name="QCLobbyRoleScientists">Ученые?</string>
+<string name="QCLobbyRoleScientists">Учёные?</string>
 <string name="QCLobbyRoleGuardianAngels">Ангелы-хранители?</string>
 <string name="QCLobbyRoleEngineers">Инженеры?</string>
 <string name="QCLobbyRoleShapeshifters">Оборотни?</string>
@@ -922,7 +922,7 @@
 <string name="ReportLabel">ЗАЯВИТЬ</string>
 <string name="SabotageLabel">САБОТАЖ</string>
 <string name="VentLabel">ЛЮК</string>
-<string name="KillLabel">УБИТ</string>
+<string name="KillLabel">УБИТЬ</string>
 <string name="DiscussLabel">ОБСУЖДАЕМ!</string>
 <string name="SkippedVoting">ВОЗДЕРЖ.</string>
 <string name="SkipVoteLabel">ВОЗДЕРЖАТЬСЯ</string>
@@ -977,7 +977,7 @@
 <string name="PSNErrorSessionFailed">Возникла проблема с текущим сеансом игры</string>
 <string name="PSNErrorSessionJoinFailed">Не удалось присоединиться к сеансу игры</string>
 <string name="PSNErrorSessionGetInfoFailed">Не удалось получить информацию о сеансе игры</string>
-<string name="PSNErrorPSNConnectionLost">Потеряно соединение с PlayStation™Network</string>
+<string name="PSNErrorPSNConnectionLost">Потеряно соединение со службами PlayStation®</string>
 <string name="PSNErrorUserSignedOut">Пользователь вышел из сети</string>
 <string name="CrossPlayTitle">Кросс-игра</string>
 <string name="CrossPlayAllPlatforms">Все платформы</string>
@@ -1326,7 +1326,7 @@
 <string name="Cosmetic.skin_RockLavaskin">Как скала</string>
 <string name="Cosmetic.skin_Science">Научная теория</string>
 <string name="Cosmetic.skin_Scientist-Blueskin">Доктор</string>
-<string name="Cosmetic.skin_Scientist-Darkskin">Темный ученый</string>
+<string name="Cosmetic.skin_Scientist-Darkskin">Темный учёный</string>
 <string name="Cosmetic.skin_Security">В безопасн.</string>
 <string name="Cosmetic.skin_Skin_SuitRedskin">Униформа «Топпат»</string>
 <string name="Cosmetic.skin_SportsBlueskin">Спортивная команда СИНИЕ</string>
@@ -1510,12 +1510,12 @@
 <string name="ItchNoStars">К сожалению, приобрести звезды на itch.io невозможно. Но если вы привяжете свой аккаунт itch.io к другой платформе (например, к другой версии для ПК), то сможете покупать и тратить звезды там! Внимание! Звезды, купленные на Nintendo Switch™, невозможно перенести и использовать на других платформах.</string>
 <string name="Roles">Роли</string>
 <string name="RolesSettings">Настройки ролей</string>
-<string name="ScientistRole">Ученый</string>
+<string name="ScientistRole">Учёный</string>
 <string name="EngineerRole">Инженер</string>
 <string name="GuardianAngelRole">Ангел-хранитель</string>
 <string name="ShapeshifterRole">Оборотень</string>
 <string name="ScientistBlurb">Проверяйте пульс в любой момент</string>
-<string name="EngineerBlurb">Можно использовать вентиляцию</string>
+<string name="EngineerBlurb">Может использовать вентиляцию</string>
 <string name="GuardianAngelBlurb">Защищайте оставшихся членов экипажа</string>
 <string name="ShapeshifterBlurb">Не дайте себя раскрыть</string>
 <string name="CrewmateBlurb">Выполняйте задания</string>
@@ -1545,8 +1545,8 @@
 <string name="ProtectedRecently">Кого-то защитил ангел-хранитель...</string>
 <string name="ScientistBlurbMed">Проверяйте пульс в любой момент.
 Выполняйте задания, чтобы зарядить батарею.</string>
-<string name="ScientistBlurbLong">У ученого всегда есть доступ к переносной панели проверки пульса, позволяющий оценить состояние членов экипажа. Но ей необходима постоянная подзарядка, поэтому ученому нужно будет выполнять задания, чтобы заряжать батарею.</string>
-<string name="EngineerBlurbMed">Можно использовать вентиляцию.</string>
+<string name="ScientistBlurbLong">У учёного всегда есть доступ к переносной панели проверки пульса, позволяющий оценить состояние членов экипажа. Но ей необходима постоянная подзарядка, поэтому ученому нужно будет выполнять задания, чтобы заряжать батарею.</string>
+<string name="EngineerBlurbMed">Может использовать вентиляцию.</string>
 <string name="EngineerBlurbLong">Инженер — это член экипажа, который может использовать вентиляцию, чтобы быстрее передвигаться и ловить предателей прямо на месте преступления. Однако оставаться там вечно нельзя, так что следите за теми, кто находится рядом с вами...</string>
 <string name="GuardianAngelBlurbMed">Окружите оставшихся членов экипажа щитом.</string>
 <string name="GuardianAngelBlurbLong">Ангел-хранитель — это призрак первого умершего члена экипажа. Он может временно защищать других живых членов экипажа. Выберите верный момент для использования щита, и тогда вы сможете помешать предателям убить свою жертву. Счастливчики!</string>
@@ -1670,7 +1670,7 @@ ID аккаунта: {0}</string>
 <string name="ErrorFailedToJoinCreatedGame">Не удалось присоединиться к созданному сеансу игры. Повторите попытку позже.</string>
 <string name="ErrorDisconnectBeforeJoining">Соединение разорвано до подключения к сеансу игры.</string>
 <string name="PSEULA_SIEA"></string>
-<string name="PSEULA_SIEE">Любой товар, приобретенный во внутриигровом магазине, будет являться покупкой у компании Sony Interactive Entertainment Network Europe Limited (“SIENE”) и подчиняться Условиям предоставления услуг PlayStation™Network, с которыми можно ознакомиться в PlayStation™Store. Пожалуйста, ознакомьтесь с правами использования - они могут быть различными для разных продуктов. Если не указано иное, товар в любом внутриигровом магазине имеет ту же возрастную категорию, что и игра.</string>
+<string name="PSEULA_SIEE">Любой товар, приобретенный во внутриигровом магазине, будет являться покупкой у компании Sony Interactive Entertainment Network Europe Limited («SIENE») и подпадает под действие Условий обслуживания PlayStation, с которыми можно ознакомиться в PlayStation Store. Пожалуйста, ознакомьтесь с правами использования — они могут быть различными для разных продуктов. Если не указано иное, товар в любом внутриигровом магазине имеет ту же возрастную категорию, что и игра.</string>
 <string name="ErrorCrossPlatformCommunication">Не удается присоединиться к игре из-за настроек коммуникации. Для подключения активируйте функцию кросс-платформенной коммуникации.</string>
 <string name="ErrorCrossPlat">В настройках этой комнаты включена функция кросс-игры, но в ваших настройках она отключена</string>
 <string name="ErrorDuplicateConnection">Зафиксирован повторный вход.</string>
@@ -1734,7 +1734,7 @@ ID аккаунта: {0}</string>
 <string name="Cosmetic.skin_w21_tree">Вечнозеленый</string>
 <string name="StatsRoleWins">Побед в роли «{0}»:	</string>
 <string name="StatsEngineerVents">Проверено люков инженером:	</string>
-<string name="StatsScientistChargesGained">Получено зарядов ученым:	</string>
+<string name="StatsScientistChargesGained">Получено зарядов учёным:	</string>
 <string name="StatsGuardianAngelCrewmatesProtected">Защищено членов экипажа ангелом-хранителем:	</string>
 <string name="StatsShapeshifterShiftedKills">Убийств превращенным оборотнем:	</string>
 <string name="QCOnlyInfo">Во время игры доступен только быстрый чат. Вы сможете играть только с теми, кто тоже использует быстрый чат.</string>
@@ -2206,13 +2206,13 @@ ID аккаунта: {0}</string>
 <string name="Cosmetic.hat_fishCap">Рыбы боятся меня</string>
 <string name="Cosmetic.hat_bandanaWBY">Сворачиваемся</string>
 <string name="PlayLabel">Играть</string>
-<string name="SettingsLabel">Настройки ролей</string>
+<string name="SettingsLabel">Настройки</string>
 <string name="NewsLabel">Новости</string>
 <string name="AccountLabel">Мой аккаунт</string>
 <string name="CreditsLabel">Благодарности</string>
 <string name="ShopLabel">Магазин</string>
 <string name="InventoryLabel">Снаряжение</string>
-<string name="StatsLabel">Параметры</string>
+<string name="StatsLabel">Статистика</string>
 <string name="FriendsLabel">Друзья</string>
 <string name="Cosmetic.hat_starBalloon">Пять из пяти</string>
 <string name="Cosmetic.visor_shuttershadesWhite">Клевые очки — белый</string>
@@ -2525,7 +2525,7 @@ ID аккаунта: {0}</string>
 <string name="GameModeFlashlight">Фонарики</string>
 <string name="GameModeCustom">Пользовательские</string>
 <string name="GameModeStandardSeek">Тьма-тьмущая</string>
-<string name="ImpostorsCategory">Предателей</string>
+<string name="ImpostorsCategory">Предатели</string>
 <string name="RolesCategory">Роли</string>
 <string name="MeetingsCategory">На собрании</string>
 <string name="PlayersCategory">Члены экипажа</string>
@@ -2550,9 +2550,9 @@ ID аккаунта: {0}</string>
 <string name="QCSelfSawRoleInLocation">Я видел(-а) игрока {0} в {1}</string>
 <string name="NoisemakerRole">Паникёр</string>
 <string name="NoisemakerBlurb">Издаёт сигнал, когда убивают</string>
-<string name="NoisemakerBlurbMed">Извещает весь экипаж о локации убийства.</string>
+<string name="NoisemakerBlurbMed">Извещайте весь экипаж о локации убийства.</string>
 <string name="NoisemakerBlurbLong">Паникёр ― необычная роль члена экипажа. В отличие от всех остальных ролей он не может выполнить функцию "Применить". Зато, когда его убивает предатель, паникёр автоматически издаёт звуковой сигнал. От этого звука предатель легко впадает в панику. Наблюдайте, как ваши товарищи спешат на место преступления, чтобы схватить предателя и отомстить за вас!</string>
-<string name="NoisemakerImpostorAlert">Предатели в панике</string>
+<string name="NoisemakerImpostorAlert">Уведомлять предателей</string>
 <string name="NoisemakerAlertDuration">Длительность сигнала</string>
 <string name="PhantomAbility">Исчезнуть</string>
 <string name="PhantomAbilityUndo">Появиться</string>
@@ -2567,7 +2567,7 @@ ID аккаунта: {0}</string>
 <string name="TrackerAbility">Вкл. слежку</string>
 <string name="TrackerAbilityUndo">Выкл. слежку</string>
 <string name="TrackerBlurb">Отследите члена экипажа на своей карте</string>
-<string name="TrackerBlurbMed">Поставить трекер на члена экипажа.</string>
+<string name="TrackerBlurbMed">Поставьте трекер на члена экипажа.</string>
 <string name="TrackerBlurbLong">Следопыт может увидеть на своей миникарте местоположение любого члена экипажа. Соблюдайте осторожность, чтобы не выглядеть слишком подозрительно, приближаясь к другому члену экипажа. Ведь трекер можно установить только находясь вблизи объекта слежки. Слежка занимает всего несколько секунд, поэтому тщательно выбирайте цель. А еще не слишком долго смотрите на миникарту, иначе станете лёгкой добычей для предателя!</string>
 <string name="TrackerCooldown">Перезарядка для слежки</string>
 <string name="TrackerDuration">Длительность слежки</string>
@@ -2820,8 +2820,8 @@ ID аккаунта: {0}</string>
 <string name="DetectiveAbility">Допрос</string>
 <string name="DetectiveAbilityNotes">Заметки</string>
 <string name="DetectiveBlurb">Собирайте информацию. Раскрывайте убийства.</string>
-<string name="DetectiveBlurbMed">Добавить информацию в Заметки.
-Допросить экипаж.</string>
+<string name="DetectiveBlurbMed">Добавляйте информацию в Заметки.
+Допрашивайте экипаж.</string>
 <string name="DetectiveNotesEmpty">Как только произойдёт убийство, мне нужно будет его расследовать...</string>
 <string name="DetectiveNearLocation">Возле: {0}</string>
 <string name="DetectiveNotesKiller">{0}</string>
@@ -2969,8 +2969,8 @@ ID аккаунта: {0}</string>
 <string name="Cosmetic.nameplate_parasite_Impostor">Он у тебя за спиной!</string>
 <string name="JudgeRole">Судья</string>
 <string name="JudgeBlurb">Руководите собранием</string>
-<string name="JudgeBlurbMed">Возьмите собрание под свой контроль, чтобы выбросить предателя.
-Если вы ошибётесь, то будете выброшены.</string>
+<string name="JudgeBlurbMed">Возьмите собрание под свой контроль, чтобы
+выбросить предателя. Если вы ошибётесь, то будете выброшены.</string>
 <string name="JudgeBlurbLong">Взять голосование под контроль</string>
 <string name="JudgeTaskRequirement">% открытых заданий</string>
 <string name="RolesHelp_Judge_01">Способность судьи под названием «Приговор» позволяет ему использовать специальный голос против одного из членов экипажа, которого судья считает предателем.</string>
@@ -2990,4 +2990,49 @@ ID аккаунта: {0}</string>
 <string name="MatchInfoGuideTitle">Информация о матче</string>
 <string name="MatchInfoGuidePlayersLabel">Игроки</string>
 <string name="MatchInfoGuideNoRolesMessage">Нет активных ролей</string>
+<string name="Cosmetic.visor_impostorShine">Совершенно невиновен</string>
+<string name="RedeemCodeLabel">Активировать код</string>
+<string name="CodeLengthLabel">Введите 14-значный код активации:</string>
+<string name="CodeErrorLabel">Код активации не найден. Убедитесь, что он введён правильно.</string>
+<string name="CodeAlreadyRedeemedLabel">Введённый вами код активации уже был использован в другой учётной записи.</string>
+<string name="CodeRedeemPopupLabel">Открыта награда: {0}! Предмет добавлен в ваш инвентарь.</string>
+<string name="SpiritGuideRole">Инфлюэнсер</string>
+<string name="SpiritGuideAbility">Сообщение</string>
+<string name="SpiritGuideBlurb">Отправляйте сообщения живым членам экипажа.</string>
+<string name="SpiritGuideBlurbMed">Отправляйте сообщения живым членам экипажа.</string>
+<string name="SpiritGuideBlurbLong">Отправляйте сообщения живым членам экипажа.</string>
+<string name="SpiritGuideCooldown">Перерыв между сообщениями</string>
+<string name="SpiritGuideAbilityCancel">Отмена</string>
+<string name="SpiritGuideAbilitySend">Отправить</string>
+<string name="SpiritGuideAbilityRefresh">Обновить</string>
+<string name="StatsSpiritGuideSentMessage">Отправлено сообщений Инфлюэнсером:</string>
+<string name="RolesHelp_SpiritGuide_01">Инфлюэнсер — это призрак с фотоаппаратом, который может отправлять уникальные изображения живым членам экипажа.</string>
+<string name="RolesHelp_SpiritGuide_02">С помощью изображений давайте членам экипажа важную информацию о том, кто вас убил и куда он направляется!</string>
+<string name="QCInfluencerMessage">У меня есть сообщение от Инфлюэнсера</string>
+<string name="QCBecauseInfluencer">Из-за сообщения от Инфлюэнсера</string>
+<string name="QCAnyInfluencerMessage">Кто-то получал сообщения от Инфлюэнсера?</string>
+<string name="QCInfluencers">Есть Инфлюэнсеры?</string>
+<string name="HorseModeToggle">Лошадь?</string>
+<string name="MatchInfoGuideRoleChance">{0} с шансом {1}%</string>
+<string name="Cosmetic.hat_atla_aang">Татуировка Аанга</string>
+<string name="Cosmetic.skin_atla_aang">Одежда Аанга</string>
+<string name="Cosmetic.hat_atla_katara">Косички Катары</string>
+<string name="Cosmetic.skin_atla_katara">Туника Катары</string>
+<string name="Cosmetic.hat_atla_zuko">Причёска Зуко</string>
+<string name="Cosmetic.visor_atla_zuko">Шрам Зуко</string>
+<string name="Cosmetic.skin_atla_zuko">Одежда Зуко</string>
+<string name="Cosmetic.hat_atla_sokka">Причёска Сокки</string>
+<string name="Cosmetic.skin_atla_sokka">Одежда Сокки</string>
+<string name="Cosmetic.hat_atla_toph">Причёска Тоф</string>
+<string name="Cosmetic.skin_atla_toph">Одежда Тоф</string>
+<string name="Cosmetic.hat_atla_tagah">Коса Таги</string>
+<string name="Cosmetic.visor_atla_tagah">Борода Таги</string>
+<string name="Cosmetic.skin_atla_tagah">Одежда Таги</string>
+<string name="Cosmetic.pet_atla_momo">Момо</string>
+<string name="Cosmetic.pet_atla_appa">Аппа</string>
+<string name="Cosmetic.nameplate_atla_fire">Народ Огня</string>
+<string name="Cosmetic.nameplate_atla_air">Воздушные Кочевники</string>
+<string name="Cosmetic.nameplate_atla_earth">Царство Земли</string>
+<string name="Cosmetic.nameplate_atla_water">Племя Воды</string>
+<string name="Cosmetic.visor_2027nye">Новый 2027 год!</string>
 </resources>
