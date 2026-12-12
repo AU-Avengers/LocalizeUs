@@ -6,6 +6,7 @@ namespace LocalizeUs.Patches;
 [HarmonyPatch]
 internal static class ReactorStringPatches
 {
+    [HarmonyPriority(Priority.Last)]
     [HarmonyPatch(typeof(TranslationController), nameof(TranslationController.GetString), typeof(StringNames), typeof(Il2CppReferenceArray<Il2CppSystem.Object>))]
     [HarmonyPatch(typeof(TranslationController), nameof(TranslationController.GetStringWithDefault), typeof(StringNames), typeof(string), typeof(Il2CppReferenceArray<Il2CppSystem.Object>))]
     [HarmonyPrefix]
@@ -19,6 +20,7 @@ internal static class ReactorStringPatches
         return true;
     }
 
+    [HarmonyPriority(Priority.Last)]
     [HarmonyPatch(typeof(TranslationController), nameof(TranslationController.GetString), typeof(string), typeof(string), typeof(Il2CppReferenceArray<Il2CppSystem.Object>))]
     [HarmonyPrefix]
     public static bool SystemTypesStringPatch(
