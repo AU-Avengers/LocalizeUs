@@ -1,17 +1,24 @@
 using System.Globalization;
 using System.Text;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
-using Reactor.Localization;
-using Reactor.Utilities;
 
 namespace LocalizeUs.Localization;
 
-public class CustomLocalizationProvider : LocalizationProvider
+public static class CustomLocalizationProvider
 {
-    private bool _loadedStrings;
-    public override int Priority => ReactorPriority.High;
+    private static bool _loadedStrings;
+    public static SupportedLangs? CurrentLanguage { get; private set; }
+    public static void Register()
+    {
+        if (TranslationController.InstanceExists)
+        {
+            var lang = TranslationController.Instance.currentLanguage.languageID;
+            OnLanguageChanged(lang);
+            CurrentLanguage = lang;
+        }
+    }
 
-    public override bool TryGetText(StringNames stringName, out string? result)
+    public static bool TryGetText(StringNames stringName, out string? result)
     {
         if ((int)stringName >= 0)
         {
@@ -26,7 +33,7 @@ public class CustomLocalizationProvider : LocalizationProvider
         return false;
     }
 
-    public override bool TryGetTextFormatted(StringNames stringName, Il2CppReferenceArray<Il2CppSystem.Object> parts, out string? result)
+    public static bool TryGetTextFormatted(StringNames stringName, Il2CppReferenceArray<Il2CppSystem.Object> parts, out string? result)
     {
         if (!TryGetText(stringName, out result)) return false;
 
@@ -34,7 +41,7 @@ public class CustomLocalizationProvider : LocalizationProvider
         return true;
     }
 
-    public override void OnLanguageChanged(SupportedLangs newLanguage)
+    public static void OnLanguageChanged(SupportedLangs newLanguage)
     {
         if (!_loadedStrings)
         {

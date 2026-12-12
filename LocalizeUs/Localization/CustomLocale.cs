@@ -2,7 +2,6 @@
 using System.Text.RegularExpressions;
 using System.Xml;
 using BepInEx.Logging;
-using Reactor.Localization;
 using UnityEngine;
 
 namespace LocalizeUs.Localization;
@@ -221,7 +220,7 @@ public static class CustomLocale
 
     public static void Initialize()
     {
-        LocalizationManager.Register(new CustomLocalizationProvider());
+        CustomLocalizationProvider.Register();
         SearchInternalLocale();
     }
 

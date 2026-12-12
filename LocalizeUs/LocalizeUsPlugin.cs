@@ -4,14 +4,12 @@ using BepInEx.Configuration;
 using BepInEx.Unity.IL2CPP;
 using HarmonyLib;
 using Il2CppInterop.Runtime.Injection;
-using MonoMod.Utils;
-using Reactor;
-using Reactor.Utilities;
+using RTLTMPro;
 
 namespace LocalizeUs;
 
 [BepInAutoPlugin("auavengers.localize.us", "Localize Us!")]
-[BepInDependency(ReactorPlugin.Id)]
+[BepInDependency(ModLoading.ReactorID, BepInDependency.DependencyFlags.SoftDependency)]
 public sealed partial class LocalizeUsPlugin : BasePlugin
 {
     /// <summary>
@@ -19,8 +17,11 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
     /// </summary>
     public static CultureInfo Culture { get; internal set; } = new("en-US");
 
+    public static LocalizeUsPlugin Instance { get; private set; } = null!;
+
     public LocalizeUsPlugin()
     {
+        Instance = this;
         CustomLocale.Initialize();
     }
 
@@ -39,13 +40,13 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
         new(ExtendedLangs.Greek, 10006, "Greek", "ελληνικά", false),
         new(ExtendedLangs.Arabic, 10007, "Arabic", "العربية", true),
         new(ExtendedLangs.Hebrew, 10008, "Hebrew", "עִבְרִית", true),
-        ];
+    ];
 
     public static LanguagePack[] GetValidLanguages()
     {
         return Languages.Where(x => !x.RightToLeft || LoadRightToLeftLanguages.Value).ToArray();
     }
-    
+
     public override void Load()
     {
         LoadRightToLeftLanguages = Config.Bind("Testing", "LoadRightToLeftLanguages", false,
@@ -59,10 +60,12 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
             langNames.Add("Lang" + pack.LanguageName.Replace(" ", string.Empty), pack.StringNameId);
             supportedLangs.Add(pack.LanguageName.Replace(" ", string.Empty), (int)pack.LangEnum);
         }
+
         EnumInjector.InjectEnumValues<StringNames>(langNames);
         EnumInjector.InjectEnumValues<SupportedLangs>(supportedLangs);
-        ReactorCredits.Register<LocalizeUsPlugin>(location =>
-            location == ReactorCredits.Location.MainMenu || location == ReactorCredits.Location.PingTracker);
+        ModLoading.Initialize();
+        ClassInjector.RegisterTypeInIl2Cpp<RTLTextMeshPro>();
+        ClassInjector.RegisterTypeInIl2Cpp<RTLTextMeshPro3D>();
 
         Harmony.PatchAll();
     }
