@@ -25,7 +25,11 @@ public static class TmpAwakePatch
     [HarmonyPostfix]
     public static void TmpAwakePostfix(TextMeshPro __instance)
     {
-        __instance.gameObject.AddComponent<RTLTextMeshPro3D>();
+        // DISABLED FOR STABILITY!!!
+        if (LocalizeUsPlugin.LoadRightToLeftLanguages.Value)
+        {
+            __instance.gameObject.AddComponent<RTLTextMeshPro3D>();
+        }
         if (!LibSansRegTmp)
         {
             LibSansRegTmp = LoadFontFromResources("LocalizeUs.Resources.LiberationSans-Regular.ttf")!;
