@@ -18,6 +18,8 @@ public static class TmpAwakePatch
     public static TMP_FontAsset BarlowBoldTmp;
     public static TMP_FontAsset BarlowSemiBoldTmp;
     public static TMP_FontAsset BarlowBoldItalicTmp;
+    public static TMP_FontAsset BarlowExtraBoldTmp;
+    public static TMP_FontAsset BarlowBlackTmp;
     public static TMP_FontAsset NotoSansArabicTmp;
     private static bool _fallbackRegistered;
 
@@ -80,6 +82,16 @@ public static class TmpAwakePatch
             BarlowBoldTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Bold.ttf", 40)!;
             BarlowBoldTmp.name = "Barlow Bold (Custom)";
         }
+        if (!BarlowExtraBoldTmp)
+        {
+            BarlowExtraBoldTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-ExtraBold.ttf")!;
+            BarlowExtraBoldTmp.name = "Barlow Extra Bold (Custom)";
+        }
+        if (!BarlowBlackTmp)
+        {
+            BarlowBlackTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Black.ttf", 40)!;
+            BarlowBlackTmp.name = "Barlow Black (Custom)";
+        }
         if (__instance.font.name == "LiberationSans SDF")
         {
             // Instead of replacing the font entirely (which causes rendering
@@ -131,6 +143,16 @@ public static class TmpAwakePatch
         {
             RegisterFallback(__instance.font, BarlowBoldTmp);
             BarlowBoldTmp.fontWeightTable = __instance.font.fontWeightTable;
+        }
+        else if (__instance.font.name == "Barlow-ExtraBold Masked" || __instance.font.name == "Barlow-ExtraBold SDF")
+        {
+            RegisterFallback(__instance.font, BarlowExtraBoldTmp);
+            BarlowExtraBoldTmp.fontWeightTable = __instance.font.fontWeightTable;
+        }
+        else if (__instance.font.name == "Barlow-Black Masked" || __instance.font.name == "Barlow-Black SDF")
+        {
+            RegisterFallback(__instance.font, BarlowBlackTmp);
+            BarlowBlackTmp.fontWeightTable = __instance.font.fontWeightTable;
         }
     }
 
