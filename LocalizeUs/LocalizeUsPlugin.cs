@@ -31,15 +31,15 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
 
     internal static readonly LanguagePack[] Languages =
     [
-        new(ExtendedLangs.Polish, 10000, "Polish", "Polski", false),
-        new(ExtendedLangs.Turkish, 10001, "Turkish", "Türkçe", false),
-        new(ExtendedLangs.Swedish, 10002, "Swedish", "Svenska", false),
-        new(ExtendedLangs.Lithuanian, 10003, "Lithuanian", "Lietuvių", false),
-        new(ExtendedLangs.Czech, 10004, "Czech", "Čeština", false),
-        new(ExtendedLangs.LiteraryChinese, 10005, "Literary Chinese", "文言文", false),
-        new(ExtendedLangs.Greek, 10006, "Greek", "ελληνικά", false),
-        new(ExtendedLangs.Arabic, 10007, "Arabic", "العربية", true),
-        new(ExtendedLangs.Hebrew, 10008, "Hebrew", "עִבְרִית", true),
+        new(ExtendedLangs.Polish, 10000, "Polish", "Polski", false, "dd-MM-yyyy"),
+        new(ExtendedLangs.Turkish, 10001, "Turkish", "Türkçe", false, "dd.MM.yyyy"),
+        new(ExtendedLangs.Swedish, 10002, "Swedish", "Svenska", false, "yyyy-MM-dd"),
+        new(ExtendedLangs.Lithuanian, 10003, "Lithuanian", "Lietuvių", false, "yyyy-MM-dd"),
+        new(ExtendedLangs.Czech, 10004, "Czech", "Čeština", false, "dd. MM. yyyy"),
+        new(ExtendedLangs.LiteraryChinese, 10005, "Literary Chinese", "文言文", false, "yyyy-MM-dd"),
+        new(ExtendedLangs.Greek, 10006, "Greek", "ελληνικά", false, "dd-MM-yyyy"),
+        new(ExtendedLangs.Arabic, 10007, "Arabic", "العربية", true, "dd-MM-yyyy"),
+        new(ExtendedLangs.Hebrew, 10008, "Hebrew", "עִבְרִית", true, "dd-MM-yyyy"),
     ];
 
     public static LanguagePack[] GetValidLanguages()
@@ -71,4 +71,4 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
     }
 }
 
-public sealed record LanguagePack(ExtendedLangs LangEnum, int StringNameId, string EnglishTitle, string LanguageName, bool RightToLeft);
+public sealed record LanguagePack(ExtendedLangs LangEnum, int StringNameId, string EnglishTitle, string LanguageName, bool RightToLeft, string DateFormat);

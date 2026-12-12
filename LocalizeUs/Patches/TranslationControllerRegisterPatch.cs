@@ -39,6 +39,7 @@ public static class TranslationControllerRegisterPatch
         {
             var localePercent = Math.Round(((float)CustomLocale.InternalLocalization[pack.LangEnum].Count / localeTotal) * 100f, 1);
             AddLangSet(pack.LangEnum, pack.LanguageName + $" ({localePercent}%)", pack.EnglishTitle);
+            __instance.dateFormats.Add((SupportedLangs)pack.LangEnum, pack.DateFormat);
         }
     }
 
