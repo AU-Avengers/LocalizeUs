@@ -34,9 +34,11 @@ public static class TranslationControllerRegisterPatch
     [HarmonyPrefix]
     public static void InitPrefix(TranslationController __instance)
     {
+        var localeTotal = CustomLocale.InternalLocalization[ExtendedLangs.English].Count;
         foreach (var pack in LocalizeUsPlugin.GetValidLanguages())
         {
-            AddLangSet(pack.LangEnum, pack.LanguageName, pack.EnglishTitle);
+            var localePercent = Math.Round(((float)CustomLocale.InternalLocalization[pack.LangEnum].Count / localeTotal) * 100f, 1);
+            AddLangSet(pack.LangEnum, pack.LanguageName + $" ({localePercent}%)", pack.EnglishTitle);
         }
     }
 
