@@ -2479,4 +2479,13 @@ Jeśli będziesz w błędzie, ty zostaniesz wyrzucony.</string>
   <string name="Cosmetic.hat_croissant">Chrupiący Kuasant</string>
   <string name="Cosmetic.hat_eggGreen">Jajecznica - Zielona</string>
   <string name="Cosmetic.hat_eggYellow">Jajecznica - Słoneczna</string>
+  <string name="MatchInfoGuideTitle">Info O Meczu</string>
+  <string name="MatchInfoGuidePlayersLabel">Gracze</string>
+  <string name="MatchInfoGuideNoRolesMessage">Brak Włączonych Ról</string>
+  <string name="Cosmetic.visor_impostorShine">Niewiniątko</string>
+  <string name="RedeemCodeLabel">Odbierz Nagrodę</string>
+  <string name="CodeLengthLabel">Tutaj wpisz swój 14-znakowy kod odbioru:</string>
+  <string name="CodeErrorLabel">Kod odbioru nie znaleziony. Upewni się, że został on wpisany poprawnie.</string>
+  <string name="CodeAlreadyRedeemedLabel">Wpisany kod odbioru został już wykorzystany na innym koncie.</string>
+  <string name="CodeRedeemPopupLabel">Odblokowano {0}! Przedmiot został dodany do twojego ekwipunku.</string>
 </resources>
