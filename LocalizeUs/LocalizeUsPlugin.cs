@@ -4,7 +4,7 @@ using BepInEx.Configuration;
 using BepInEx.Unity.IL2CPP;
 using HarmonyLib;
 using Il2CppInterop.Runtime.Injection;
-using RTLTMPro;
+using LocalizeUs.RightToLeft;
 
 namespace LocalizeUs;
 
@@ -64,8 +64,7 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
         EnumInjector.InjectEnumValues<StringNames>(langNames);
         EnumInjector.InjectEnumValues<SupportedLangs>(supportedLangs);
         ModLoading.Initialize();
-        ClassInjector.RegisterTypeInIl2Cpp<RTLTextMeshPro>();
-        ClassInjector.RegisterTypeInIl2Cpp<RTLTextMeshPro3D>();
+        ClassInjector.RegisterTypeInIl2Cpp<TextPlacerComponent>();
 
         Harmony.PatchAll();
     }

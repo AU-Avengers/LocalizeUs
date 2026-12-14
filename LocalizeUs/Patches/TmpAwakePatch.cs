@@ -1,6 +1,6 @@
 using System.Reflection;
 using HarmonyLib;
-using RTLTMPro;
+using LocalizeUs.RightToLeft;
 using TMPro;
 using UnityEngine;
 
@@ -150,7 +150,7 @@ public static class TmpAwakePatch
         // DISABLED FOR STABILITY!!!
         if (LocalizeUsPlugin.LoadRightToLeftLanguages.Value)
         {
-            __instance.gameObject.AddComponent<RTLTextMeshPro3D>();
+            __instance.gameObject.AddComponent<TextPlacerComponent>();
         }
         if (__instance.font.name == "LiberationSans SDF")
         {

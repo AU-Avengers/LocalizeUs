@@ -126,23 +126,7 @@ public static class CustomLocale
     public static string BepinexLocaleDirectory =>
         Path.Combine(BepInEx.Paths.BepInExRootPath, "CustomLocales", "LocalizeUs");
 
-    public static ExtendedLangs CurrentLanguage
-    {
-        get
-        {
-            try
-            {
-                var langName = AmongUs.Data.DataManager.Settings.Language.CurrentLanguage;
-                return (ExtendedLangs)langName;
-            }
-            catch
-            {
-                return ExtendedLangs.English;
-            }
-        }
-    }
-
-    public static bool IsRightToLeftLanguage() => CurrentLanguage is ExtendedLangs.Hebrew or ExtendedLangs.Arabic;
+    public static bool IsRightToLeftLanguage() => CustomLocalizationProvider.UseRightToLeft;
 
     public static Dictionary<string, string> TmpTextList { get; } = new()
     {
