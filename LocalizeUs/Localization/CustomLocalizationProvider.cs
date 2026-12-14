@@ -8,6 +8,7 @@ public static class CustomLocalizationProvider
 {
     private static bool _loadedStrings;
     public static SupportedLangs? CurrentLanguage { get; private set; }
+    public static bool UseRightToLeft { get; private set; }
     public static void Register()
     {
         if (TranslationController.InstanceExists)
@@ -43,13 +44,15 @@ public static class CustomLocalizationProvider
 
     public static void OnLanguageChanged(SupportedLangs newLanguage)
     {
+        var langPack = LocalizeUsPlugin.Languages.FirstOrDefault(x => x.LangEnum == (ExtendedLangs)newLanguage);
+        UseRightToLeft = langPack != null && langPack.RightToLeft;
         if (!_loadedStrings)
         {
             CustomLocale.LoadExternalLocale();
             _loadedStrings = true;
         }
 
-        if (CustomLocale.LangCultureList.TryGetValue(HelperUtils.ToCustom(newLanguage), out var culture))
+        if (CustomLocale.LangCultureList.TryGetValue(ToCustom(newLanguage), out var culture))
         {
             LocalizeUsPlugin.Culture = new(culture);
         }
