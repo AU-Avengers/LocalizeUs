@@ -24,6 +24,8 @@ public static class TmpAwakePatch
     public static TMP_FontAsset AmaticScTmp;
     private static bool _fallbackRegistered;
     private static bool _vcrFallbackRegistered;
+    public static string BarlowBlackTmpFontName = "Barlow Black (Custom)";
+    public static string BarlowBlackTmpMaterialName;
 
     public static void LoadAllFonts()
     {
@@ -66,31 +68,51 @@ public static class TmpAwakePatch
         {
             BarlowSemiBoldTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-SemiBold.ttf")!;
             BarlowSemiBoldTmp.name = "Barlow Semi Bold (Custom)";
+            var regMat = BarlowSemiBoldTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
         if (!BarlowBoldItalicTmp)
         {
             BarlowBoldItalicTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-BoldItalic.ttf")!;
             BarlowBoldItalicTmp.name = "Barlow Bold Italic (Custom)";
+            var regMat = BarlowBoldItalicTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
         if (!BarlowBoldTmp)
         {
             BarlowBoldTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Bold.ttf", 40)!;
             BarlowBoldTmp.name = "Barlow Bold (Custom)";
+            var regMat = BarlowBoldTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
         if (!BarlowExtraBoldTmp)
         {
             BarlowExtraBoldTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-ExtraBold.ttf")!;
             BarlowExtraBoldTmp.name = "Barlow Extra Bold (Custom)";
+            var regMat = BarlowExtraBoldTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
+
         if (!BarlowBlackTmp)
         {
             BarlowBlackTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Black.ttf", 40)!;
             BarlowBlackTmp.name = "Barlow Black (Custom)";
+            var regMat = BarlowBlackTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
+
         if (!BarlowRegTmp)
         {
             BarlowRegTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Regular.ttf")!;
             BarlowRegTmp.name = "Barlow Regular (Custom)";
+            var regMat = BarlowRegTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 0.2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0.01f);
             var semiBoldWeight = new TMP_FontWeightPair();
             semiBoldWeight.regularTypeface = BarlowSemiBoldTmp;
             BarlowRegTmp.fontWeightTable[9] = semiBoldWeight;
@@ -173,12 +195,18 @@ public static class TmpAwakePatch
             RegisterFallback(__instance.font, BarlowSemiBoldTmp);
             BarlowSemiBoldTmp.fontWeightTable = __instance.font.fontWeightTable;
         }
-        else if (__instance.font.name == "Barlow-Regular Masked" || __instance.font.name == "Barlow-Regular SDF" || __instance.font.name == "Barlow-Regular Outline")
+        else if (__instance.font.name == "Barlow-Regular Masked" || __instance.font.name == "Barlow-Regular SDF")
         {
             RegisterFallback(__instance.font, BarlowRegTmp);
             // __instance.ForceMeshUpdate(true);
         }
-        else if (__instance.font.name == "Barlow-Bold Masked" || __instance.font.name == "Barlow-Bold SDF")
+        else if (__instance.font.name == "Barlow-Regular Outline")
+        {
+            __instance.font = BarlowRegTmp;
+            __instance.material.SetColor(ShaderUtilities.ID_OutlineColor, Color.black);
+            __instance.ForceMeshUpdate(true);
+        }
+        else if (__instance.font.name == "Barlow-Bold-Masked" || __instance.font.name == "Barlow-Bold SDF")
         {
             RegisterFallback(__instance.font, BarlowBoldTmp);
             BarlowBoldTmp.fontWeightTable = __instance.font.fontWeightTable;
@@ -260,6 +288,7 @@ public static class TmpAwakePatch
                 2048,
                 2048);
             fontAsset.atlasPopulationMode = AtlasPopulationMode.Dynamic;
+            fontAsset.hideFlags = HideFlags.DontUnloadUnusedAsset;
             File.Delete(tempPath);
 
             return fontAsset;
