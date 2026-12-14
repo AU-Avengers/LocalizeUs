@@ -21,18 +21,12 @@ public static class TmpAwakePatch
     public static TMP_FontAsset BarlowExtraBoldTmp;
     public static TMP_FontAsset BarlowBlackTmp;
     public static TMP_FontAsset NotoSansArabicTmp;
+    public static TMP_FontAsset AmaticScTmp;
     private static bool _fallbackRegistered;
     private static bool _vcrFallbackRegistered;
 
-    [HarmonyPatch(typeof(TextMeshPro), nameof(TextMeshPro.Awake))]
-    [HarmonyPostfix]
-    public static void TmpAwakePostfix(TextMeshPro __instance)
+    public static void LoadAllFonts()
     {
-        // DISABLED FOR STABILITY!!!
-        if (LocalizeUsPlugin.LoadRightToLeftLanguages.Value)
-        {
-            __instance.gameObject.AddComponent<RTLTextMeshPro3D>();
-        }
         if (!LibSansRegTmp)
         {
             LibSansRegTmp = LoadFontFromResources("LocalizeUs.Resources.LiberationSans-Regular.ttf")!;
@@ -58,15 +52,15 @@ public static class TmpAwakePatch
             NotoSansArabicTmp = LoadFontFromResources("LocalizeUs.Resources.NotoSans-Arabic.ttf")!;
             NotoSansArabicTmp.name = "NotoSans Arabic (Custom)";
         }
+        if (!AmaticScTmp)
+        {
+            AmaticScTmp = LoadFontFromResources("LocalizeUs.Resources.AmaticSC-Bold.ttf")!;
+            AmaticScTmp.name = "Amatic SC (Custom)";
+        }
         if (!VcrRegTmp)
         {
             VcrRegTmp = LoadFontFromResources("LocalizeUs.Resources.marisas-vcr-osd-mono-faithful-32x.ttf")!;
             VcrRegTmp.name = "Marisa's VCR OSD Mono Faithful (Custom)";
-        }
-        if (!BarlowRegTmp)
-        {
-            BarlowRegTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Regular.ttf")!;
-            BarlowRegTmp.name = "Barlow Regular (Custom)";
         }
         if (!BarlowSemiBoldTmp)
         {
@@ -92,6 +86,40 @@ public static class TmpAwakePatch
         {
             BarlowBlackTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Black.ttf", 40)!;
             BarlowBlackTmp.name = "Barlow Black (Custom)";
+        }
+        if (!BarlowRegTmp)
+        {
+            BarlowRegTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Regular.ttf")!;
+            BarlowRegTmp.name = "Barlow Regular (Custom)";
+            var semiBoldWeight = new TMP_FontWeightPair();
+            semiBoldWeight.regularTypeface = BarlowSemiBoldTmp;
+            BarlowRegTmp.fontWeightTable[9] = semiBoldWeight;
+            RegisterFallback(BarlowRegTmp, BarlowSemiBoldTmp);
+            var boldWeight = new TMP_FontWeightPair();
+            boldWeight.regularTypeface = BarlowBoldTmp;
+            boldWeight.italicTypeface = BarlowBoldItalicTmp;
+            BarlowRegTmp.fontWeightTable[9] = boldWeight;
+            RegisterFallback(BarlowRegTmp, BarlowBoldTmp);
+            RegisterFallback(BarlowRegTmp, BarlowBoldItalicTmp);
+            var heavyWeight = new TMP_FontWeightPair();
+            heavyWeight.regularTypeface = BarlowExtraBoldTmp;
+            BarlowRegTmp.fontWeightTable[9] = heavyWeight;
+            RegisterFallback(BarlowRegTmp, BarlowExtraBoldTmp);
+            var blackWeight = new TMP_FontWeightPair();
+            blackWeight.regularTypeface = BarlowBlackTmp;
+            BarlowRegTmp.fontWeightTable[9] = blackWeight;
+            RegisterFallback(BarlowRegTmp, BarlowBlackTmp);
+        }
+    }
+    [HarmonyPatch(typeof(TextMeshPro), nameof(TextMeshPro.Awake))]
+    [HarmonyPostfix]
+    public static void TmpAwakePostfix(TextMeshPro __instance)
+    {
+        LoadAllFonts();
+        // DISABLED FOR STABILITY!!!
+        if (LocalizeUsPlugin.LoadRightToLeftLanguages.Value)
+        {
+            __instance.gameObject.AddComponent<RTLTextMeshPro3D>();
         }
         if (__instance.font.name == "LiberationSans SDF")
         {
@@ -145,10 +173,10 @@ public static class TmpAwakePatch
             RegisterFallback(__instance.font, BarlowSemiBoldTmp);
             BarlowSemiBoldTmp.fontWeightTable = __instance.font.fontWeightTable;
         }
-        else if (__instance.font.name == "Barlow-Regular Masked" || __instance.font.name == "Barlow-Regular SDF")
+        else if (__instance.font.name == "Barlow-Regular Masked" || __instance.font.name == "Barlow-Regular SDF" || __instance.font.name == "Barlow-Regular Outline")
         {
             RegisterFallback(__instance.font, BarlowRegTmp);
-            BarlowRegTmp.fontWeightTable = __instance.font.fontWeightTable;
+            // __instance.ForceMeshUpdate(true);
         }
         else if (__instance.font.name == "Barlow-Bold Masked" || __instance.font.name == "Barlow-Bold SDF")
         {
@@ -164,6 +192,16 @@ public static class TmpAwakePatch
         {
             RegisterFallback(__instance.font, BarlowBlackTmp);
             BarlowBlackTmp.fontWeightTable = __instance.font.fontWeightTable;
+        }
+        else if (__instance.font.name == "Brook Masked" || __instance.font.name == "Brook SDF")
+        {
+            RegisterFallback(__instance.font, AmaticScTmp);
+            AmaticScTmp.fontWeightTable = __instance.font.fontWeightTable;
+            __instance.fontStyle = FontStyles.UpperCase;
+        }
+        else
+        {
+            Warning($"Font {__instance.font.name} is ignored.");
         }
     }
 
