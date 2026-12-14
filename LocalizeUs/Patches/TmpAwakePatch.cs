@@ -15,6 +15,7 @@ public static class TmpAwakePatch
     public static TMP_FontAsset LibSansBoldItalicTmp;
     public static TMP_FontAsset VcrRegTmp;
     public static TMP_FontAsset BarlowRegTmp;
+    public static TMP_FontAsset BarlowItalicTmp;
     public static TMP_FontAsset BarlowBoldTmp;
     public static TMP_FontAsset BarlowSemiBoldTmp;
     public static TMP_FontAsset BarlowBoldItalicTmp;
@@ -77,6 +78,14 @@ public static class TmpAwakePatch
             BarlowBoldItalicTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-BoldItalic.ttf")!;
             BarlowBoldItalicTmp.name = "Barlow Bold Italic (Custom)";
             var regMat = BarlowBoldItalicTmp.material;
+            regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
+            regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
+        }
+        if (!BarlowItalicTmp)
+        {
+            BarlowItalicTmp = LoadFontFromResources("LocalizeUs.Resources.Barlow-Italic.ttf", 40)!;
+            BarlowItalicTmp.name = "Barlow Italic (Custom)";
+            var regMat = BarlowItalicTmp.material;
             regMat.SetFloat(ShaderUtilities.ID_OutlineWidth, 2f);
             regMat.SetFloat(ShaderUtilities.ID_FaceDilate, 0f);
         }
@@ -184,6 +193,11 @@ public static class TmpAwakePatch
             __instance.font = VcrRegTmp;
             // __instance.font.fontWeightTable = VcrRegTmp.fontWeightTable;
             // RegisterFallback(__instance.font, VcrRegTmp);
+        }
+        else if (__instance.font.name == "Barlow-Italic SDF")
+        {
+            RegisterFallback(__instance.font, BarlowItalicTmp);
+            BarlowItalicTmp.fontWeightTable = __instance.font.fontWeightTable;
         }
         else if (__instance.font.name == "Barlow-BoldItalic Masked" || __instance.font.name == "Barlow-BoldItalic SDF")
         {
