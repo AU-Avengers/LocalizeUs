@@ -20,8 +20,8 @@ public class TextPlacerComponent(IntPtr cppPtr) : MonoBehaviour(cppPtr)
             TextAlignmentOptions.BottomRight => TextAlignmentOptions.BottomLeft,
             TextAlignmentOptions.CaplineLeft => TextAlignmentOptions.CaplineRight,
             TextAlignmentOptions.CaplineRight => TextAlignmentOptions.CaplineLeft,
-            /*TextAlignmentOptions.MidlineLeft => TextAlignmentOptions.MidlineRight,
-            TextAlignmentOptions.MidlineRight => TextAlignmentOptions.MidlineLeft,*/
+            TextAlignmentOptions.MidlineLeft => TextAlignmentOptions.MidlineRight,
+            TextAlignmentOptions.MidlineRight => TextAlignmentOptions.MidlineLeft,
             TextAlignmentOptions.TopLeft => TextAlignmentOptions.TopRight,
             TextAlignmentOptions.TopRight => TextAlignmentOptions.TopLeft,
             _ => alignment,
@@ -42,6 +42,7 @@ public class TextPlacerComponent(IntPtr cppPtr) : MonoBehaviour(cppPtr)
 
         if (!IsDefaultedToRight && RecentlyRightToLeft != CustomLocalizationProvider.UseRightToLeft)
         {
+            RecentlyRightToLeft = CustomLocalizationProvider.UseRightToLeft;
             TmpText.alignment = GetOppositeAlignment(TmpText.alignment);
         }
         // TmpText.isRightToLeftText = CustomLocalizationProvider.UseRightToLeft;
