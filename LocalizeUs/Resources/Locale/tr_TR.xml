@@ -19,6 +19,8 @@
   <string name="GhostImpostor">Öldün. Sabotaj yapmaya devam edebilirsin.</string>
   <string name="ImpostorTask">Sabotaj yap ve herkesi öldür.</string>
   <string name="FakeTasks">Sahte Görevler:</string>
+  <string name="TaskComplete">Görev Tamamlandı!</string>
+  <string name="ExileTextSP">{0} bir Katildi.</string>
   <string name="ExileTextSN">{0} bir Katil Değildi.</string>
   <string name="ExileTextPP">{0} bir Katildi.</string>
   <string name="ExileTextPN">{0} bir Katil Değildi.</string>

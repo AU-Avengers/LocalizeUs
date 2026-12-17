@@ -19,6 +19,8 @@
   <string name="GhostImpostor">汝已歿，猶可為奸。</string>
   <string name="ImpostorTask">壞其器，屠戮衆生。</string>
   <string name="FakeTasks">偽務：</string>
+  <string name="TaskComplete">務成！</string>
+  <string name="ExileTextSP">{0}乃奸也。</string>
   <string name="ExileTextSN">{0}非奸。</string>
   <string name="ExileTextPP">{0}乃一奸。</string>
   <string name="ExileTextPN">{0}非奸。</string>

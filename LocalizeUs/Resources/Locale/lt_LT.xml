@@ -16,6 +16,7 @@
   <string name="GhostImpostor">Jūs negyvi. Jūs visdar galite sabotažinti.</string>
   <string name="ImpostorTask">Sabotažinkite ir nužudykite visus.</string>
   <string name="FakeTasks">Netikros užduotys.</string>
+  <string name="ExileTextSP">{0} buvo Iždavikas.</string>
   <string name="ExileTextSN">{0} nebuvo Iždavikas</string>
   <string name="ExileTextPP">{0} buvo Iždavikas.</string>
   <string name="ExileTextPN">{0} nebuvo Iždavikas</string>
@@ -26,6 +27,7 @@
   <string name="ImpostorsRemainP">{0} Iždavikų liko.</string>
   <string name="PublicHeader">Viešus</string>
   <string name="HostHeader">{0} Iždavikų liko.</string>
+  <string name="TaskComplete">Užduotis padaryta!</string>
   <string name="Hallway">Kolidorius</string>
   <string name="Engines">Varikliai</string>
   <string name="UpperEngine">Viršutinis variklis</string>

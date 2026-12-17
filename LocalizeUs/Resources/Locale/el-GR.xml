@@ -17,6 +17,8 @@
   <string name="GhostImpostor">Είσαι νεκρός. Μπορείς ακόμα να διαπράξεις δολιοφθορά.</string>
   <string name="ImpostorTask">Διέπραξε δολιοφθορά και σκότωσε το πλήρωμα.</string>
   <string name="FakeTasks">Ψεύτικα καθήκοντα:</string>
+  <string name="TaskComplete">Καθήκοντα ολοκληρομένα!</string>
+  <string name="ExileTextSP">Ο {0} ήταν ο Απατεώνας.</string>
   <string name="ExileTextSN">Ο {0} δεν ήτανε ο Απατεώνας.</string>
   <string name="ExileTextPP">Ο {0} ήτανε Απατεώνας.</string>
   <string name="ExileTextPN">Ο {0} δεν ήτανε Απατεώνας.</string>
