@@ -139,15 +139,6 @@ public static class CustomLocale
 
     internal static ManualLogSource Logger { get; } = BepInEx.Logging.Logger.CreateLogSource("CustomLocale");
 
-    public static string Get(string name, string? defaultValue = null)
-    {
-        var currentLanguage =
-            TranslationController.InstanceExists
-                ? TranslationController.Instance.currentLanguage.languageID
-                : SupportedLangs.English;
-        return Get(HelperUtils.ToCustom(currentLanguage), name, defaultValue);
-    }
-
     public static string Get(ExtendedLangs language, string name, string? defaultValue = null)
     {
         if (CustomLocalization.TryGetValue(language, out var translations) &&

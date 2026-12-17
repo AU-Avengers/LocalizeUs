@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Text;
+using AmongUs.GameOptions;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 
 namespace LocalizeUs.Localization;
@@ -65,7 +66,25 @@ public static class CustomLocalizationProvider
             foreach (var stringName in TranslationController.Instance.currentLanguage.AllStrings)
             {
                 var value = stringName.Value.Replace("<", "{").Replace(">", "}").Replace("&", "{and}");
-                sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\">{value}</string>");
+                if (newLanguage == SupportedLangs.English)
+                {
+                    if (stringName.Key.StartsWith("Cosmetic.", StringComparison.InvariantCultureIgnoreCase))
+                    {
+                        sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\" weblate-flags=\"priority:25\">{value}</string>");
+                    }
+                    else if (stringName.Key.Contains("Role") || Enum.GetValues<RoleTypes>().Any(x => stringName.Key.Contains(x.ToString())))
+                    {
+                        sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\" weblate-flags=\"priority:125\">{value}</string>");
+                    }
+                    else
+                    {
+                        sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\">{value}</string>");
+                    }
+                }
+                else
+                {
+                    sBuilder.AppendLine(CultureInfo.InvariantCulture, $"<string name=\"{stringName.Key}\">{value}</string>");
+                }
             }
             sBuilder.AppendLine($"</resources>");
             Directory.CreateDirectory(Path.Combine(BepInEx.Paths.BepInExRootPath, "LuLocale"));
