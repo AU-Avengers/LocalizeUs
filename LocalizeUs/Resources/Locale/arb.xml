@@ -1,3 +1,28 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
+  <string name="LocalButton">محلي</string>
+  <string name="OnlineButton">اونلاين</string>
+  <string name="HowToPlayButton">كيفية اللعب</string>
+  <string name="FreePlayButton">التدرب</string>
+  <string name="PrivateHeader">خاص</string>
+  <string name="HostHeader">المضيف</string>
+  <string name="ExitButton">الخروج</string>
+  <string name="BackButton">الرجوع</string>
+  <string name="EnterCode">ادخل الرمز الرقمي</string>
+  <string name="GhostIgnoreTasks">انت ميت. استمتع بمشاهدة الفوضى.</string>
+  <string name="GhostDoTasks">انت ميت. اكمل مهامك لتربح.</string>
+  <string name="TotalTasksCompleted">مجموع المهامات المكتملة</string>
+  <string name="GhostImpostor">انت ميت. مازال بامكانك التخريب.</string>
+  <string name="ImpostorTask">خرب و اقتل الجميع.</string>
+  <string name="FakeTasks">المهام المزيفة:</string>
+  <string name="TaskComplete">اكتملت المهمة!</string>
+  <string name="ExileTextSP">{0} كان هو المحتال.</string>
+  <string name="ExileTextSN">{0} لم يكن هو المحتال.</string>
+  <string name="ExileTextPP">{0} كان محتالا.</string>
+  <string name="ExileTextPN">{0} لم يكن محتالا.</string>
+  <string name="NoExileSkip">لم يطرد احد. (تخطي)</string>
+  <string name="NoExileTie">لم يطرد احد. (تعادل)</string>
+  <string name="ExileTextNonConfirm">{0} طرد.</string>
+  <string name="ImpostorsRemainS">بقي {0} محتال.</string>
+  <string name="ImpostorsRemainP">بقي {0} محتالين.</string>
 </resources>
