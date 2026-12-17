@@ -15,8 +15,6 @@
   <string name="GhostImpostor">انت ميت. مازال بامكانك التخريب.</string>
   <string name="ImpostorTask">خرب و اقتل الجميع.</string>
   <string name="FakeTasks">المهام المزيفة:</string>
-  <string name="TaskComplete">اكتملت المهمة!</string>
-  <string name="ExileTextSP">{0} كان هو المحتال.</string>
   <string name="ExileTextSN">{0} لم يكن هو المحتال.</string>
   <string name="ExileTextPP">{0} كان محتالا.</string>
   <string name="ExileTextPN">{0} لم يكن محتالا.</string>

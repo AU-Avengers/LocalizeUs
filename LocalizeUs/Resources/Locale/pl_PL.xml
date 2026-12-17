@@ -20,8 +20,6 @@
   <string name="GhostImpostor">Nie żyjesz. Możesz nadal sabotować.</string>
   <string name="ImpostorTask">Sabotuj i zabij wszystkich.</string>
   <string name="FakeTasks">Fałszywe zadania:</string>
-  <string name="TaskComplete">Zadanie Wykonane!</string>
-  <string name="ExileTextSP">{0} był Intruzem.</string>
   <string name="ExileTextSN">{0} nie był Intruzem.</string>
   <string name="ExileTextPP">{0} był jednym z Intruzów.</string>
   <string name="ExileTextPN">{0} nie był jednym z Intruzów.</string>

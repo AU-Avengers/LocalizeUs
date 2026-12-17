@@ -18,8 +18,6 @@
   <string name="GhostImpostor">אתה מת. אתה עדיין יכול לחבל במערכות.</string>
   <string name="ImpostorTask">תחבל במערכות ותהרוג את כולם.</string>
   <string name="FakeTasks">זייף את המשימות:</string>
-  <string name="TaskComplete">המשימה הושלמה!</string>
-  <string name="ExileTextSP">{0} היה המתחזה.</string>
   <string name="ExileTextSN">{0} לא היה המתחזה.</string>
   <string name="ExileTextPP">{0} היה מתחזה.</string>
   <string name="ExileTextPN">{0} לא היה מתחזה.</string>

@@ -20,8 +20,6 @@
   <string name="GhostImpostor">Jsi mrtev. Můžeš nadále sabotovat.</string>
   <string name="ImpostorTask">Sabotuj a zabij všechny.</string>
   <string name="FakeTasks">Falešné Úkoly:</string>
-  <string name="TaskComplete">Úkol Splněn!</string>
-  <string name="ExileTextSP">{0} byl/a tím Vetřelcem.</string>
   <string name="ExileTextSN">{0} nebyl/a tím Vetřelcem.</string>
   <string name="ExileTextPP">{0} byl/a Vetřelec.</string>
   <string name="ExileTextPN">{0} nebyl/a Vetřelec.</string>
