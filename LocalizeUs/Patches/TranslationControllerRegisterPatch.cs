@@ -35,7 +35,7 @@ public static class TranslationControllerRegisterPatch
     public static void InitPrefix(TranslationController __instance)
     {
         var localeTotal = CustomLocale.InternalLocalization[ExtendedLangs.English].Count;
-        foreach (var pack in LocalizeUsPlugin.GetValidLanguages())
+        foreach (var pack in LocalizeUsPlugin.Languages)
         {
             var localePercent = Math.Round(((float)CustomLocale.InternalLocalization[pack.LangEnum].Count / localeTotal) * 100f, 1);
             AddLangSet(pack.LangEnum, pack.LanguageName + $" ({localePercent}%)", pack.EnglishTitle);

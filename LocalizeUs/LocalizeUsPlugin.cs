@@ -26,7 +26,6 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
     }
 
     public Harmony Harmony { get; } = new(Id);
-    public static ConfigEntry<bool> LoadRightToLeftLanguages { get; private set; }
     public static ConfigEntry<bool> CreateBaseXmlFiles { get; private set; }
 
     internal static readonly LanguagePack[] Languages =
@@ -42,20 +41,13 @@ public sealed partial class LocalizeUsPlugin : BasePlugin
         new(ExtendedLangs.Hebrew, 10008, "Hebrew", "עִבְרִית", true, "dd-MM-yyyy"),
     ];
 
-    public static LanguagePack[] GetValidLanguages()
-    {
-        return Languages.Where(x => !x.RightToLeft || LoadRightToLeftLanguages.Value).ToArray();
-    }
-
     public override void Load()
     {
-        LoadRightToLeftLanguages = Config.Bind("Testing", "LoadRightToLeftLanguages", false,
-            "If enabled, languages like Arabic or Hebrew will be loaded in.");
         CreateBaseXmlFiles = Config.Bind("Testing", "CreateBaseXmlFiles", false,
             "If enabled, as languages are loaded, their XML files will be created.");
         var langNames = new Dictionary<string, object>();
         var supportedLangs = new Dictionary<string, object>();
-        foreach (var pack in GetValidLanguages())
+        foreach (var pack in Languages)
         {
             langNames.Add("Lang" + pack.LanguageName.Replace(" ", string.Empty), pack.StringNameId);
             supportedLangs.Add(pack.LanguageName.Replace(" ", string.Empty), (int)pack.LangEnum);

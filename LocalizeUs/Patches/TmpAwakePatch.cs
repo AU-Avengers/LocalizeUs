@@ -147,11 +147,7 @@ public static class TmpAwakePatch
     public static void TmpAwakePostfix(TextMeshPro __instance)
     {
         LoadAllFonts();
-        // DISABLED FOR STABILITY!!!
-        if (LocalizeUsPlugin.LoadRightToLeftLanguages.Value)
-        {
             __instance.gameObject.AddComponent<TextPlacerComponent>();
-        }
         if (__instance.font.name == "LiberationSans SDF")
         {
             // Instead of replacing the font entirely (which causes rendering
