@@ -19,7 +19,8 @@
 <string name="GhostImpostor" weblate-flags="priority:125">You're dead. You can still sabotage.</string>
 <string name="ImpostorTask" weblate-flags="priority:125">Sabotage and kill everyone.</string>
 <string name="FakeTasks">Fake Tasks:</string>
-<string name="Lang????????">Task Completed!</string>
+<string name="TaskComplete">Task Completed!</string>
+<string name="ExileTextSP">{0} was The Impostor.</string>
 <string name="ExileTextSN">{0} was not The Impostor.</string>
 <string name="ExileTextPP">{0} was An Impostor.</string>
 <string name="ExileTextPN">{0} was not An Impostor.</string>
