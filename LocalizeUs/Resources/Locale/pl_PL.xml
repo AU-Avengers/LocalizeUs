@@ -226,7 +226,7 @@ Jeżeli ty i reszta załogi nie macie wystarczająco informacji, możecie pomin�
   <string name="GameShortTasks"># Zadania Krótkie</string>
   <string name="GameEmergencyCooldown">Cooldown Spotkania Awaryjnego</string>
   <string name="GameSecondsAbbrev">{0}s</string>
-  <string name="GameConfirmImpostor">Potwierdzenie wyrzucenia Intruza</string>
+  <string name="GameConfirmImpostor">Wyrzucenie Potwierdza</string>
   <string name="GameVisualTasks">Wizualizacja Zadań</string>
   <string name="GameAnonymousVotes">Anonimowe Głosowanie</string>
   <string name="GameTaskBarMode">Licznik Zadań Aktualizuje Się</string>
@@ -1059,7 +1059,7 @@ Musisz posiadać konto Among Us aby grać online.</string>
   <string name="PSNErrorSessionFailed">Coś poszło nie tak z aktualną sesją gry</string>
   <string name="PSNErrorSessionJoinFailed">Nie udało się dołączyć do sesji gry</string>
   <string name="PSNErrorSessionGetInfoFailed">Nie uzyskano informacji o sesji gry</string>
-  <string name="PSNErrorPSNConnectionLost">Utracono połączenie z PlayStation™Network</string>
+  <string name="PSNErrorPSNConnectionLost">Utracono połączenie z PlayStation® services</string>
   <string name="PSNErrorUserSignedOut">Użytkownik się wylogował</string>
   <string name="TimeOutText">Logowanie trochę zajmuje. Chcesz kontynuować w trybie offline?</string>
   <string name="LevelShorthand">Poziom {0}</string>
@@ -1534,7 +1534,7 @@ Jeśli rozłączysz swoje konto i nie będziesz miał tego ID, nie będziemy w s
   <string name="ConfirmLinkExistingAccount">Potwierdź połączenie do istniejącego konta</string>
   <string name="BeginLabel">ZACZNIJ</string>
   <string name="ShowAccountSupportID5">Pokaż ID konta</string>
-  <string name="Cosmetic.hat_2026nye">Nowy Rok 2026</string>
+  <string name="Cosmetic.hat_2026nye">Co za rok 2026</string>
   <string name="Cosmetic.hat_stardew_linus">Włosy Linusa</string>
   <string name="Cosmetic.visor_stardew_linus">Broda Linusa</string>
   <string name="Cosmetic.skin_stardew_linus">Liście Linusa</string>
@@ -1721,7 +1721,7 @@ Spróbować ponownie?</string>
   <string name="QCLobbyRoleTrackers">Namierzacze?</string>
   <string name="TrackerRole">Namierzacz</string>
   <string name="TrackerAbility">Namierz</string>
-  <string name="TrackerAbilityUndo">Przestań Namierzać</string>
+  <string name="TrackerAbilityUndo">Rozłącz</string>
   <string name="TrackerBlurb">Namierzaj Załoganta swoją mapą</string>
   <string name="TrackerBlurbMed">Przymocuj do Załoganta Namierzacz by oglądać
 ich drogę po mapie.</string>
@@ -2184,7 +2184,7 @@ Spróbuj ponownie później.</string>
   <string name="Cosmetic.skin_Sanskin">Sans Granie</string>
   <string name="MaxPingTime">Czas Pomiędzy Pingami</string>
   <string name="Cosmetic.hat_pk06_Lights">Światełka</string>
-  <string name="Cosmetic.hats_newyears2018">Nowy Rok 2019</string>
+  <string name="Cosmetic.hats_newyears2018">Co za rok 2019</string>
   <string name="Cosmetic.hat_pk06_tree">Choineczka</string>
   <string name="Cosmetic.hat_pkHW01_BatWings">Nietoperz</string>
   <string name="Cosmetic.hat_pkHW01_Horns">Diabeł</string>
@@ -2271,7 +2271,7 @@ Spróbuj ponownie później.</string>
   <string name="Cosmetic.skin_BusinessFemskin">Kiecka Biznesowa</string>
   <string name="Cosmetic.skin_BusinessFem-Tanskin">Kiecka Biznesowa - Jasnobrązowa</string>
   <string name="Cosmetic.skin_Capt">Licencja Pilota</string>
-  <string name="Cosmetic.skin_CCC">Załogant Centralizacji Chaosu</string>
+  <string name="Cosmetic.skin_CCC">Członek Centralizacji Chaosu</string>
   <string name="Cosmetic.skin_D2Cskin">Kopiący Dzieciak</string>
   <string name="Cosmetic.skin_General">Generał Galeforce</string>
   <string name="Cosmetic.skin_RockIceskin">Zmarzłem</string>
@@ -2372,8 +2372,8 @@ Jeśli będziesz w błędzie, ty zostaniesz wyrzucony.</string>
   <string name="Cosmetic.pet_frankendog">Pies Pana Franka</string>
   <string name="Cosmetic.hat_mohawk_bubblegum">Irokez - Guma Balonowa</string>
   <string name="Cosmetic.hat_pkHW01_PlagueHat">Splagowany</string>
-  <string name="PSEULA_SIEA">Zakup i użytek przedmiotów podlega Warunkom Korzystania z Sieci oraz Umowy Użytkownika. Ta usługa została udostępniona przez Sony Interactive Entertainment America.</string>
-  <string name="PSEULA_SIEE">Wszelkie przedmioty bądź treści zakupione w grze będą wykupione od Sony Interactive Entertainment Network Europe Limited ("SIENE") i będą podlegać Warunkom Korzystania PlayStation™Network oraz Umowy Użytkownika które są dostępne na PlayStation™Store. Prosimy o sprawdzenie praw użytkowania dla każdego zakupu gdyż mogą się one różnić w zależności od przedmiotu. O ile nie wskazano inaczej, każde treści dostępne w dowolnym sklepie wewnątrz gry posiadają tą samą kategorię wiekową jak w grze.</string>
+  <string name="PSEULA_SIEA">Zakup i użytek przedmiotów podlega Warunkom Korzystania PlayStation. Ta usługa została udostępniona przez Sony Interactive Entertainment America.</string>
+  <string name="PSEULA_SIEE">Wszelkie przedmioty bądź treści zakupione w grze będą wykupione od Sony Interactive Entertainment Network Europe Limited ("SIENE") i będą podlegać Warunkom Korzystania PlayStation które są dostępne na PlayStation Store. Prosimy o sprawdzenie praw użytkowania dla każdego zakupu gdyż mogą się one różnić w zależności od przedmiotu. O ile nie wskazano inaczej, każde treści dostępne w dowolnym sklepie wewnątrz gry posiadają tą samą kategorię wiekową jak w grze.</string>
   <string name="Cosmetic.hat_pk05_RHM">Cylinder Praworęcznego</string>
   <string name="Cosmetic.skin_w21_deer">Je Leń</string>
   <string name="Cosmetic.skin_w21_nutcracker">Dziadek do Orzechów</string>
@@ -2565,4 +2565,100 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.skin_greedygrampaskin">Chciwy Dziad</string>
   <string name="Cosmetic.visor_IceBeard">Zmarzluch</string>
   <string name="Cosmetic.hat_Igloo">Dom Pingwinów</string>
+  <string name="SpiritGuideRole" weblate-flags="priority:125">Influencer</string>
+  <string name="StatsSpiritGuideSentMessage" weblate-flags="priority:125">Wysłane Znaki Jako Influencer:</string>
+  <string name="RolesHelp_SpiritGuide_01" weblate-flags="priority:125">Influencer jest duchem martwego Załoganta. Posiada on aparat, mogący wysyłać znaki do żywych.</string>
+  <string name="QCInfluencerMessage">Dostałem znak od Influencera</string>
+  <string name="QCBecauseInfluencer">Przez znak Influencera</string>
+  <string name="QCAnyInfluencerMessage">Dostał ktoś znak od Influencera?</string>
+  <string name="QCInfluencers">Influencerzy?</string>
+  <string name="SpiritGuideAbility" weblate-flags="priority:125">Wyślij Znak</string>
+  <string name="SpiritGuideBlurb" weblate-flags="priority:125">Wysyłaj znaki do żywych Załogantów</string>
+  <string name="SpiritGuideBlurbMed" weblate-flags="priority:125">Wysyłaj znaki do żywych Załogantów.</string>
+  <string name="SpiritGuideBlurbLong" weblate-flags="priority:125">Wysyłaj znaki do żywych Załogantów.</string>
+  <string name="SpiritGuideCooldown" weblate-flags="priority:125">Cooldown Wysłania</string>
+  <string name="SpiritGuideAbilityCancel" weblate-flags="priority:125">Anuluj</string>
+  <string name="SpiritGuideAbilitySend" weblate-flags="priority:125">Wyślij</string>
+  <string name="SpiritGuideAbilityRefresh" weblate-flags="priority:125">Odśwież</string>
+  <string name="RolesHelp_SpiritGuide_02" weblate-flags="priority:125">Użyj obrazków aby przekazać Załodze ważne informacje, jak na przykład kto cię zabił i dokąd zmierza!</string>
+  <string name="MatchInfoGuideRoleChance" weblate-flags="priority:125">{0}na{1}%</string>
+  <string name="FilterLow">Niski</string>
+  <string name="FilterMed">Średni</string>
+  <string name="FilterHigh">Duży</string>
+  <string name="FilterVeryHigh">Wielki</string>
+  <string name="FilterLong">Długi</string>
+  <string name="HorseModeToggle">Konie?</string>
+  <string name="Cosmetic.hat_Present" weblate-flags="priority:25">Otwórz Mnie!</string>
+  <string name="Cosmetic.skin_presentskin" weblate-flags="priority:25">Spód Prezentu</string>
+  <string name="Cosmetic.visor_Rudolph" weblate-flags="priority:25">Jasny Nos!</string>
+  <string name="Cosmetic.hat_Scrudge" weblate-flags="priority:25">Ej Ty, Chłopcze!</string>
+  <string name="Cosmetic.hat_Snowman" weblate-flags="priority:25">Frosty pod Przykrywką</string>
+  <string name="Cosmetic.nameplate_SnowmiesPlate" weblate-flags="priority:25">Ja i moje chłodne Ziomki</string>
+  <string name="Cosmetic.hat_StarTopper" weblate-flags="priority:25">Jestem Gwiazdą</string>
+  <string name="Cosmetic.skin_uglysweaterskin" weblate-flags="priority:25">Sweter od Ciotki</string>
+  <string name="Cosmetic.nameplate_winterForestPlate" weblate-flags="priority:25">Zapach Sosen</string>
+  <string name="Cosmetic.visor_henry" weblate-flags="priority:25">Nie patrz się tak na mnie</string>
+  <string name="Cosmetic.nameplate_WrappingPaperPlate" weblate-flags="priority:25">Zrób ze mnie Wrappa</string>
+  <string name="Cosmetic.hat_crownBean" weblate-flags="priority:25">Baronowa Fasol</string>
+  <string name="Cosmetic.hat_crownDouble" weblate-flags="priority:25">Podwójna Korona</string>
+  <string name="Cosmetic.hat_crownTall" weblate-flags="priority:25">Długie Panowanie</string>
+  <string name="Cosmetic.hat_wigJudge" weblate-flags="priority:25">Wasza Okazałość</string>
+  <string name="Cosmetic.hat_wigTall" weblate-flags="priority:25">Pudrowa Peruka</string>
+  <string name="Cosmetic.hat_cashHat" weblate-flags="priority:25">Robię sobie Zielone</string>
+  <string name="Cosmetic.hat_tinFoil" weblate-flags="priority:25">Nie dajta się nabrać</string>
+  <string name="Cosmetic.hat_mareLwyd" weblate-flags="priority:25">Straszny Kuń</string>
+  <string name="Cosmetic.hat_schnapp" weblate-flags="priority:25">Włochacz Pospolitus</string>
+  <string name="Cosmetic.hat_Sorry" weblate-flags="priority:25">Sorka</string>
+  <string name="Cosmetic.visor_wash" weblate-flags="priority:25">Brudas</string>
+  <string name="Cosmetic.visor_anime" weblate-flags="priority:25">Anime Szybka</string>
+  <string name="Cosmetic.visor_teary" weblate-flags="priority:25">To Nie Ja!</string>
+  <string name="Cosmetic.visor_tvColorTest" weblate-flags="priority:25">Koniec Transmisji</string>
+  <string name="Cosmetic.visor_beautyMark" weblate-flags="priority:25">Pieprzyk Piękności</string>
+  <string name="Cosmetic.visor_Stealthgoggles" weblate-flags="priority:25">Stalkujące Oczy</string>
+  <string name="Cosmetic.visor_Plsno" weblate-flags="priority:25">plz nie</string>
+  <string name="Cosmetic.hat_NewYear2023" weblate-flags="priority:25">Co za rok 2023</string>
+  <string name="Cosmetic.hat_NewYear2024" weblate-flags="priority:25">Co za rok 2024</string>
+  <string name="Cosmetic.hat_NewYear2025" weblate-flags="priority:25">Co za rok 2025</string>
+  <string name="Cosmetic.visor_2027nye" weblate-flags="priority:25">Co za rok 2027</string>
+  <string name="Cosmetic.pet_HolidayHamPet" weblate-flags="priority:25">Świąteczny Szynek</string>
+  <string name="Cosmetic.pet_YuleGoatPet" weblate-flags="priority:25">Blänt</string>
+  <string name="Cosmetic.skin_Box1skin" weblate-flags="priority:25">Zapakowany</string>
+  <string name="Cosmetic.skin_BubbleWrapskin" weblate-flags="priority:25">Delikatny</string>
+  <string name="Cosmetic.skin_Burlapskin" weblate-flags="priority:25">Elegancki Konop</string>
+  <string name="Cosmetic.skin_BushSign1skin" weblate-flags="priority:25">A to tylko Krzak</string>
+  <string name="Cosmetic.skin_Horse1skin" weblate-flags="priority:25">Straszna Szata</string>
+  <string name="Cosmetic.skin_Sack1skin" weblate-flags="priority:25">Sakwa Ziemniorów</string>
+  <string name="Cosmetic.skin_benoit" weblate-flags="priority:25">Benoit Blank</string>
+  <string name="Cosmetic.hat_babybean" weblate-flags="priority:25">Fasoleczka</string>
+  <string name="Cosmetic.skin_Astronaut-Blueskin" weblate-flags="priority:25">Astronauta - Granatowy</string>
+  <string name="Cosmetic.skin_Astronaut-Cyanskin" weblate-flags="priority:25">Astronauta - Niebieski</string>
+  <string name="Cosmetic.skin_Astronaut-Orangeskin" weblate-flags="priority:25">Astronauta - Pomarańczowy</string>
+  <string name="Cosmetic.hat_osiris" weblate-flags="priority:25">Hełm Osirisa</string>
+  <string name="Cosmetic.hat_maraSov" weblate-flags="priority:25">Mara Sov</string>
+  <string name="Cosmetic.skin_D2Osiris" weblate-flags="priority:25">Zbroja Osirisa</string>
+  <string name="Cosmetic.hat_saint14" weblate-flags="priority:25">Hełm Saint-14'ego</string>
+  <string name="Cosmetic.skin_D2Saint14" weblate-flags="priority:25">Zbroja Saint-14'ego</string>
+  <string name="Cosmetic.hat_shaxx" weblate-flags="priority:25">Hełm Shaxx'a</string>
+  <string name="Cosmetic.skin_D2Shaxx" weblate-flags="priority:25">Zbroja Shaxx'a</string>
+  <string name="Cosmetic.hat_titan" weblate-flags="priority:25">Hełm Tytana</string>
+  <string name="Cosmetic.hat_warlock" weblate-flags="priority:25">Hełm Warloka</string>
+  <string name="Cosmetic.hat_hunter" weblate-flags="priority:25">Kaptur Łowcy</string>
+  <string name="Cosmetic.skin_D2Titan" weblate-flags="priority:25">Zbroja Tytana</string>
+  <string name="Cosmetic.skin_D2Warlock" weblate-flags="priority:25">Zbroja Warloka</string>
+  <string name="Cosmetic.skin_D2Hunter" weblate-flags="priority:25">Zbroja Łowcy</string>
+  <string name="Cosmetic.hat_starhorse" weblate-flags="priority:25">Gwiezdny Kuń</string>
+  <string name="Cosmetic.hat_savathun" weblate-flags="priority:25">Korona Savathûna</string>
+  <string name="Cosmetic.visor_savathun" weblate-flags="priority:25">Oczy Savathûna</string>
+  <string name="Cosmetic.hat_caiatl" weblate-flags="priority:25">Hełm Caiatla</string>
+  <string name="Cosmetic.visor_eliksni" weblate-flags="priority:25">Twarz Eliksni</string>
+  <string name="Cosmetic.hat_pyramid" weblate-flags="priority:25">Piramidy</string>
+  <string name="Cosmetic.visor_erisBandage" weblate-flags="priority:25">E.M.B</string>
+  <string name="Cosmetic.hat_erisMorn" weblate-flags="priority:25">E.M</string>
+  <string name="Cosmetic.hat_chalice" weblate-flags="priority:25">Kielich Calusa</string>
+  <string name="Cosmetic.pet_D2PoukaPet" weblate-flags="priority:25">Pauka</string>
+  <string name="Cosmetic.pet_D2WormPet" weblate-flags="priority:25">Robak</string>
+  <string name="Cosmetic.pet_D2GhostPet" weblate-flags="priority:25">Goust</string>
+  <string name="Cosmetic.nameplate_hunter" weblate-flags="priority:25">Łowcza Duma</string>
+  <string name="Cosmetic.nameplate_lightfall" weblate-flags="priority:25">Upadek Światła</string>
+  <string name="Cosmetic.visor_chimkin" weblate-flags="priority:25">Kurczę</string>
 </resources>
