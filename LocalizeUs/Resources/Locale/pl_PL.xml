@@ -68,7 +68,7 @@
   <string name="UploadData">Wyślij Dane</string>
   <string name="InspectSample">Przeanalizuj Próbkę</string>
   <!-- It's the same thing -->
-    <string name="EmptyChute">Wyrzuć Śmieci</string>
+    <string name="EmptyChute">Opróżnij Śmieci</string>
   <string name="EmptyGarbage">Wyrzuć Śmieci</string>
   <string name="AlignEngineOutput">Skalibruj Wyjście Silnika</string>
   <string name="FixWiring">Połącz Kable</string>
@@ -500,7 +500,7 @@ Czteroosobowe gry będą kończyć się dosyć szybko i zazwyczaj Intruzi będą
   <string name="CrewmateRolesHeader">Role Załogi</string>
   <string name="ImpostorRolesHeader">Role Intruzów</string>
   <string name="LocalLobbyLabel">Lokalne Lobby</string>
-  <string name="NumberRoleHeader">Ilość Ról</string>
+  <string name="NumberRoleHeader">Ilość Roli</string>
   <string name="ChanceRoleHeader">% Szansa</string>
   <string name="WaitingForPlayers">Oczekiwanie na graczy</string>
   <string name="FinalHideCategory">Ostateczne chowanie</string>
@@ -921,15 +921,15 @@ OCZEKIWANIE NA GOSPODARZA</string>
   <string name="QCResNice">Fajnie</string>
   <string name="QCResUhOh">Uh-oh</string>
   <string name="SecurityLogsSystem">Logi</string>
-  <string name="SecurityCamsSystem">Kamery bezpieczeństwa</string>
+  <string name="SecurityCamsSystem">Kamery</string>
   <string name="AdminMapSystem">Mapa Administracyjna</string>
   <string name="VitalsSystem">Monitor vitalsów</string>
   <string name="EngagementScreenSignIn">Logowanie...</string>
   <string name="SaveGameOutOfSpaceCancel">Spróbuj ponownie</string>
   <string name="ErrorLogIn">Nie udało się połączyć z twoim kontem Among Us.</string>
   <string name="SuccessLogIn">Powiodło się logowanie na twoje konto!</string>
-  <string name="UserName">NAZWA UŻYTKOWNIKA</string>
-  <string name="RandomizeName">Wylosuj nazwę</string>
+  <string name="UserName">NAZWA</string>
+  <string name="RandomizeName">Losuj Nazwę</string>
   <string name="ChangeName">Zmień Nazwę</string>
   <string name="GuardianWait">Poczekaj aż twój Opiekun Prawny udzieli ci pozwolenia by używać Zwykłego Czatu i zmieniać nazwę.</string>
   <string name="EmailResend">Wyślij ponownie E-mail</string>
@@ -1061,7 +1061,7 @@ Musisz posiadać konto Among Us aby grać online.</string>
   <string name="PSNErrorSessionGetInfoFailed">Nie uzyskano informacji o sesji gry</string>
   <string name="PSNErrorPSNConnectionLost">Utracono połączenie z PlayStation® services</string>
   <string name="PSNErrorUserSignedOut">Użytkownik się wylogował</string>
-  <string name="TimeOutText">Logowanie trochę zajmuje. Chcesz kontynuować w trybie offline?</string>
+  <string name="TimeOutText">Trochę ci się to loguje. Chcesz kontynuować w trybie offline?</string>
   <string name="LevelShorthand">Poziom {0}</string>
   <string name="MaxLevel">Maksymalny poziom</string>
   <string name="Cosmetic.hat_AbominalHat">Abominalna głowa</string>
@@ -2210,7 +2210,7 @@ Spróbuj ponownie później.</string>
   <string name="Cosmetic.hat_Rupert">Rupert</string>
   <string name="Cosmetic.hat_TenGallon_Black">Szeryf z Zachodu - Czarny</string>
   <string name="Cosmetic.hat_TenGallon_White">Szeryf z Zachodu - Biały</string>
-  <string name="Cosmetic.hat_ThomasC">Kapelusz Thomasa</string>
+  <string name="Cosmetic.hat_ThomasC">Czapa Tomasza</string>
   <string name="Cosmetic.hat_ToppatHair">Spoko Katie</string>
   <string name="Cosmetic.hat_Traffic_Blue">Pachołek Drogowy - Niebieski</string>
   <string name="Cosmetic.hat_Traffic_Red">Pachołek Drogowy - Czerwony</string>
@@ -2661,4 +2661,5 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.nameplate_hunter" weblate-flags="priority:25">Łowcza Duma</string>
   <string name="Cosmetic.nameplate_lightfall" weblate-flags="priority:25">Upadek Światła</string>
   <string name="Cosmetic.visor_chimkin" weblate-flags="priority:25">Kurczę</string>
+  <string name="Cosmetic.nameplate_pusheen_03" weblate-flags="priority:25">Nie Pączkuj się ze mną</string>
 </resources>
