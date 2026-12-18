@@ -62,7 +62,7 @@
   <string name="FuelEngines">Zatankuj Paliwo</string>
   <string name="ChartCourse">Wyznacz Kurs</string>
   <string name="StartReactor">Uruchom Reaktor</string>
-  <string name="SwipeCard">Odbij Kartę</string>
+  <string name="SwipeCard">Przeciągnij Kartę</string>
   <string name="ClearAsteroids">Zniszcz Asteroidy</string>
   <string name="DownloadData">Pobierz Dane</string>
   <string name="UploadData">Wyślij Dane</string>
@@ -81,7 +81,7 @@
   <string name="FixLights">Napraw Światła</string>
   <string name="FixLightsName">Światła</string>
   <string name="CleanO2Filter">Wyczyść Filtr Tlenu</string>
-  <string name="FixComms">Awaria Komunikacji</string>
+  <string name="FixComms">Sabotaż Komunikacji</string>
   <string name="RestoreOxy">Zapasy Tlenu wyczerpią się za</string>
   <string name="RestoreOxyName">Niski poziom Tlenu</string>
   <string name="StabilizeSteering">Stabilizuj stery</string>
@@ -1018,7 +1018,7 @@ Niektóre funkcje mogą potrzebować zgody rodzica lub opiekuna w zależności o
   <string name="NoneLabel">ŻADNE</string>
   <string name="PoorLabel">SŁABE</string>
   <string name="GoodLabel">DOBRE</string>
-  <string name="GoOffline">Przejdź w tryb offline</string>
+  <string name="GoOffline">Tryb Niewidoczny</string>
   <string name="ProceedLabel">KONTYNUUJ</string>
   <string name="LogLabel">USTAW</string>
   <string name="ReadingLabel">ODCZYT</string>
@@ -1614,7 +1614,7 @@ Jeśli rozłączysz swoje konto i nie będziesz miał tego ID, nie będziemy w s
   <string name="Cosmetic.hat_bday_cake">Kawałek Dobrego Ciasta</string>
   <string name="SwitchEShopBrowseAll">Przeglądaj wszystkie przedmioty na Nintendo eShop</string>
   <string name="CrossPlayEnabledWarning">Gra Międzyplatformowa Włączona: Możesz napotkać się na graczy z innych platform.</string>
-  <string name="QCResYeetCrew">{0} leci</string>
+  <string name="QCResYeetCrew">wylatujesz {0}</string>
   <string name="LogInInfoTextSwitch">Jeżeli zarejestrujesz się do pełnego konta, możesz zawsze zalogować się później. Jeżeli nie masz konta, stworzy się ono automatycznie.</string>
   <string name="QCLobbyRolePhantoms">Fantomy?</string>
   <string name="PhantomAbility">Zniknij</string>
