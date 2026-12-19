@@ -2662,4 +2662,157 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.nameplate_lightfall" weblate-flags="priority:25">Upadek Światła</string>
   <string name="Cosmetic.visor_chimkin" weblate-flags="priority:25">Kurczę</string>
   <string name="Cosmetic.nameplate_pusheen_03" weblate-flags="priority:25">Nie Pączkuj się ze mną</string>
+  <string name="Cosmetic.hat_fishCap" weblate-flags="priority:25">Walę Postrachem</string>
+  <string name="Cosmetic.hat_bandanaWBY" weblate-flags="priority:25">Bandana na Głowę</string>
+  <string name="Cosmetic.visor_shuttershadesWhite" weblate-flags="priority:25">Zabawa Trwa - Biała</string>
+  <string name="Cosmetic.visor_shuttershadesPink" weblate-flags="priority:25">Zabawa Trwa - Radman'owa</string>
+  <string name="Cosmetic.visor_shuttershadesPurple" weblate-flags="priority:25">Zabawa Trwa - Fioletowa</string>
+  <string name="Cosmetic.visor_shuttershadesBlue" weblate-flags="priority:25">Zabawa Trwa - Niebieska</string>
+  <string name="Cosmetic.visor_shuttershadesLime" weblate-flags="priority:25">Zabawa Trwa - Zielona</string>
+  <string name="Cosmetic.visor_shuttershadesYellow" weblate-flags="priority:25">Zabawa Trwa - Żółta</string>
+  <string name="Cosmetic.hat_glowstickPink" weblate-flags="priority:25">Całonocna Dyskoteka - Różowa</string>
+  <string name="Cosmetic.hat_glowstickYellow" weblate-flags="priority:25">Całonocna Dyskoteka - Żółta</string>
+  <string name="Cosmetic.hat_glowstickCyan" weblate-flags="priority:25">Całonocna Dyskoteka - Cyjanowa</string>
+  <string name="Cosmetic.hat_glowstickOrange" weblate-flags="priority:25">Całonocna Dyskoteka - Pomarańczowa</string>
+  <string name="Cosmetic.hat_glowstickPurple" weblate-flags="priority:25">Całonocna Dyskoteka - Fioletowa</string>
+  <string name="Cosmetic.nameplate_pusheen_01" weblate-flags="priority:25">Kawaii UwU</string>
+  <string name="Cosmetic.hat_pickaxe" weblate-flags="priority:25">No ale nie we mnie</string>
+  <string name="Cosmetic.hat_anchor" weblate-flags="priority:25">Kotwicą w Łeb</string>
+  <string name="Cosmetic.hat_antenna" weblate-flags="priority:25">Antena</string>
+  <string name="Cosmetic.hat_sharkfin" weblate-flags="priority:25">Rekin w Kosmosie</string>
+  <string name="Cosmetic.hat_lilShroom" weblate-flags="priority:25">Grzybek</string>
+  <string name="Cosmetic.hat_bb1_lilShroomRed" weblate-flags="priority:25">Grzybek - Czerwony</string>
+  <string name="Cosmetic.hat_bb1_lilShroomBlue" weblate-flags="priority:25">Grzybek - Niebieski</string>
+  <string name="Cosmetic.hat_bb1_lilShroomGlowing" weblate-flags="priority:25">Grzybek - Świecący</string>
+  <string name="Cosmetic.hat_mushbuns" weblate-flags="priority:25">Grzybouszny</string>
+  <string name="Cosmetic.hat_bucket" weblate-flags="priority:25">Mistrz Zamków z Piasku</string>
+  <string name="Cosmetic.hat_mushroomBeret" weblate-flags="priority:25">Artystyczny Beret</string>
+  <string name="Cosmetic.hat_fungleFlower" weblate-flags="priority:25">Pięknie Cuchnie</string>
+  <string name="Cosmetic.hat_fishingHat" weblate-flags="priority:25">Twój Ojciec na Wakacjach</string>
+  <string name="Cosmetic.hat_killerplant" weblate-flags="priority:25">Chyba Mnie Lubi</string>
+  <string name="Cosmetic.hat_shovel" weblate-flags="priority:25">Wkopuję Się</string>
+  <string name="Cosmetic.hat_bucketHat" weblate-flags="priority:25">W Modzie</string>
+  <string name="Cosmetic.hat_bb1_bucketHatBee" weblate-flags="priority:25">W Modzie - Pszczela</string>
+  <string name="Cosmetic.hat_bb1_bucketHatBlack" weblate-flags="priority:25">W Modzie - Czarna</string>
+  <string name="Cosmetic.hat_bb1_bucketHatCamo" weblate-flags="priority:25">W Modzie - Moro</string>
+  <string name="Cosmetic.hat_bb1_bucketHatFlowers" weblate-flags="priority:25">W Modzie - Kwiecisty</string>
+  <string name="Cosmetic.hat_bb1_bucketHatWhite" weblate-flags="priority:25">W Modzie - Piaskowy</string>
+  <string name="Cosmetic.hat_mysteryBones" weblate-flags="priority:25">Zgniła Czaszka</string>
+  <string name="Cosmetic.visor_doubleeyepatch" weblate-flags="priority:25">Podwójne Arrrrr</string>
+  <string name="Cosmetic.visor_marshmallow" weblate-flags="priority:25">Na Ognisku</string>
+  <string name="Cosmetic.visor_starfish" weblate-flags="priority:25">Przyssała Się</string>
+  <string name="Cosmetic.visor_fishhook" weblate-flags="priority:25">Jest Jeden Haczyk</string>
+  <string name="Cosmetic.visor_sunscreenv" weblate-flags="priority:25">Coś Tu Cuchnie</string>
+  <string name="Cosmetic.skin_FishSkinskin" weblate-flags="priority:25">Coś Tu Rybi</string>
+  <string name="Cosmetic.skin_FishingSkinskin" weblate-flags="priority:25">Łowię po Komplementy</string>
+  <string name="Cosmetic.skin_InnerTubeSkinskin" weblate-flags="priority:25">Nie Umiem Pływać</string>
+  <string name="Cosmetic.skin_bb1_rainbowTube" weblate-flags="priority:25">Nie Umiem Pływać Prosto</string>
+  <string name="Cosmetic.skin_LifeVestSkinskin" weblate-flags="priority:25">Za Burtę</string>
+  <string name="Cosmetic.pet_Creb" weblate-flags="priority:25">Kreb</string>
+  <string name="Cosmetic.nameplate_zipline" weblate-flags="priority:25">Koniec Trasy</string>
+  <string name="Cosmetic.nameplate_grill" weblate-flags="priority:25">Rybi Grill</string>
+  <string name="Cosmetic.nameplate_plant" weblate-flags="priority:25">Co za Słodka Roślinka</string>
+  <string name="Cosmetic.nameplate_sandcastle" weblate-flags="priority:25">Zachód na Plaży</string>
+  <string name="Cosmetic.nameplate_cliffs" weblate-flags="priority:25">Gdzie Są Moje Okulary</string>
+  <string name="Cosmetic.nameplate_Celeste" weblate-flags="priority:25">W Górę i w Przód</string>
+  <string name="Cosmetic.nameplate_flyingStrawberry" weblate-flags="priority:25">Łapta Mnie</string>
+  <string name="Cosmetic.hat_madeline" weblate-flags="priority:25">Włosy Madeline</string>
+  <string name="Cosmetic.hat_badeline" weblate-flags="priority:25">Włosy Badeline</string>
+  <string name="Cosmetic.visor_theobeard" weblate-flags="priority:25">Broda Theo</string>
+  <string name="Cosmetic.hat_theohair" weblate-flags="priority:25">Włosy Theo</string>
+  <string name="Cosmetic.hat_bird" weblate-flags="priority:25">Ptok</string>
+  <string name="Cosmetic.skin_Theoskin" weblate-flags="priority:25">Ciuszki Theo</string>
+  <string name="Cosmetic.skin_MadelineSkinskin" weblate-flags="priority:25">Ciuszki Madeline</string>
+  <string name="Cosmetic.skin_BadelineSkinskin" weblate-flags="priority:25">Kurtka Badeline</string>
+  <string name="Cosmetic.pet_Strawb" weblate-flags="priority:25">Latająca Truskawka</string>
+  <string name="Cosmetic.pet_napstamate" weblate-flags="priority:25">Napstagant</string>
+  <string name="Cosmetic.hat_undyne" weblate-flags="priority:25">Sprawiedliwości Zadość</string>
+  <string name="Cosmetic.hat_floweyGood" weblate-flags="priority:25">Twój Najlepszy Przyjaciel</string>
+  <string name="Cosmetic.hat_floweyBad" weblate-flags="priority:25">Twój Największy Koszmar</string>
+  <string name="Cosmetic.hat_spear" weblate-flags="priority:25">Włócznia Sprawiedliwości</string>
+  <string name="Cosmetic.hat_boneUndertale" weblate-flags="priority:25">Kościastycznie</string>
+  <string name="Cosmetic.hat_duck" weblate-flags="priority:25">Ptaszek Niosący Załogę</string>
+  <string name="Cosmetic.nameplate_flowers" weblate-flags="priority:25">Pewnego Razu</string>
+  <string name="Cosmetic.nameplate_fight" weblate-flags="priority:25">Będziesz Miał Fatalny Czas</string>
+  <string name="Cosmetic.skin_Undyneskin" weblate-flags="priority:25">Luźne Ciuszki Sprawiedliwości</string>
+  <string name="Cosmetic.skin_Papyrusskin" weblate-flags="priority:25">FajnySzkielet95</string>
+  <string name="Cosmetic.nameplate_battlefield" weblate-flags="priority:25">Chodź Się Naparzać</string>
+  <string name="Cosmetic.nameplate_hominid" weblate-flags="priority:25">ZAPP!</string>
+  <string name="Cosmetic.hat_castleCrasher" weblate-flags="priority:25">Hełm Crasher'a</string>
+  <string name="Cosmetic.hat_hattyHattington" weblate-flags="priority:25">Kapelusz Hattington'a</string>
+  <string name="Cosmetic.hat_alienHominid" weblate-flags="priority:25">Anteny Kosmity</string>
+  <string name="Cosmetic.hat_king" weblate-flags="priority:25">Korona Króla</string>
+  <string name="Cosmetic.visor_hattyHattington" weblate-flags="priority:25">Hatty ma Słodkie Łzy</string>
+  <string name="Cosmetic.visor_king" weblate-flags="priority:25">Dostojności Króla</string>
+  <string name="Cosmetic.visor_alienHominid" weblate-flags="priority:25">Dolnogryz Kosmity</string>
+  <string name="Cosmetic.pet_Rammy" weblate-flags="priority:25">Baranek</string>
+  <string name="Cosmetic.skin_KingSkinskin" weblate-flags="priority:25">Szata Króla</string>
+  <string name="Cosmetic.skin_HattySkinskin" weblate-flags="priority:25">Czarowny Strój Hatty'ego</string>
+  <string name="Cosmetic.skin_CrusaderSkinskin" weblate-flags="priority:25">Zbroja Crasher'a</string>
+  <string name="Cosmetic.nameplate_hourglass" weblate-flags="priority:25">Brak Czasu do Stracenia</string>
+  <string name="Cosmetic.nameplate_shadows" weblate-flags="priority:25">Twoja Umowa Wygasła</string>
+  <string name="Cosmetic.hat_hatkid" weblate-flags="priority:25">Czapka Dzieceka</string>
+  <string name="Cosmetic.hat_conductor" weblate-flags="priority:25">Maska Konduktora</string>
+  <string name="Cosmetic.hat_mustachegirl" weblate-flags="priority:25">Czerwony Kapturek</string>
+  <string name="Cosmetic.hat_bowkid" weblate-flags="priority:25">Kokarda Kokardowego Dzieceka</string>
+  <string name="Cosmetic.skin_HatKidSkinskin" weblate-flags="priority:25">Peleryna Dzieceka</string>
+  <string name="Cosmetic.skin_MoustacheKidSkinskin" weblate-flags="priority:25">Szaty Wąsiatej Dziewczynki</string>
+  <string name="Cosmetic.skin_Conductorskin" weblate-flags="priority:25">Mundur Konduktora</string>
+  <string name="Cosmetic.skin_BowKidskin" weblate-flags="priority:25">Sukienka Kokardowego Dzieceka</string>
+  <string name="Cosmetic.pet_Crow" weblate-flags="priority:25">Wściekła Wrona</string>
+  <string name="Cosmetic.visor_mustachegirl" weblate-flags="priority:25">Wąs Wąsiatej Dziewczynki</string>
+  <string name="Cosmetic.nameplate_torch" weblate-flags="priority:25">Rozświetlić Noc</string>
+  <string name="Cosmetic.nameplate_dungeonFloor" weblate-flags="priority:25">Tańcz do Śmierci</string>
+  <string name="Cosmetic.hat_shopkeeper" weblate-flags="priority:25">Czapka Frederyka</string>
+  <string name="Cosmetic.hat_cadence" weblate-flags="priority:25">Bandana Cadence</string>
+  <string name="Cosmetic.hat_nocturna" weblate-flags="priority:25">Kucyk Nocturny</string>
+  <string name="Cosmetic.hat_skull" weblate-flags="priority:25">Trochę Tak Je Znałem</string>
+  <string name="Cosmetic.skin_FrederickSkinskin" weblate-flags="priority:25">Ciuszki Frederyka</string>
+  <string name="Cosmetic.skin_CadenceSkinskin" weblate-flags="priority:25">Tabard Cadence</string>
+  <string name="Cosmetic.skin_Nocturnaskin" weblate-flags="priority:25">Skrzydła Nocturny</string>
+  <string name="Cosmetic.visor_shopkeeper" weblate-flags="priority:25">Kozia Bródka Frederyka</string>
+  <string name="Cosmetic.pet_DancingSkeletonPet" weblate-flags="priority:25">Potrząsacz Kości</string>
+  <string name="Cosmetic.nameplate_honk" weblate-flags="priority:25">BIIP</string>
+  <string name="Cosmetic.nameplate_knife" weblate-flags="priority:25">Pokój Nigdy Nie Wchodził w Grę</string>
+  <string name="Cosmetic.pet_GoosePet" weblate-flags="priority:25">Gąska</string>
+  <string name="Cosmetic.hat_bell" weblate-flags="priority:25">Złoty Dzwon</string>
+  <string name="Cosmetic.hat_goosefloaty" weblate-flags="priority:25">Gęsi Ponton</string>
+  <string name="Cosmetic.hat_gardener" weblate-flags="priority:25">Czapka Ogrodnika</string>
+  <string name="Cosmetic.visor_goose" weblate-flags="priority:25">Gęsi Dziub</string>
+  <string name="Cosmetic.visor_gardenernose" weblate-flags="priority:25">Nos Ogrodnika</string>
+  <string name="Cosmetic.visor_wimpglasses" weblate-flags="priority:25">Okulary Słabiaka</string>
+  <string name="Cosmetic.skin_GardenerSkin1skin" weblate-flags="priority:25">Ciuszki Ogrodnika</string>
+  <string name="Cosmetic.skin_Wimpskin" weblate-flags="priority:25">Ciuszki Słabiaka</string>
+  <string name="Cosmetic.hat_shiitakeHat" weblate-flags="priority:25">Twardnik Japoński</string>
+  <string name="Cosmetic.hat_mushmuffsHat" weblate-flags="priority:25">Niezłe Nuty Lecą</string>
+  <string name="Cosmetic.hat_shrapnelHat" weblate-flags="priority:25">Ałć, Bolało</string>
+  <string name="Cosmetic.visor_mushroomeyesVisor" weblate-flags="priority:25">Sporo Wizji</string>
+  <string name="Cosmetic.visor_animesunglassesVisor" weblate-flags="priority:25">Żmijowata Zabawa</string>
+  <string name="Cosmetic.visor_heartsunglassesgoldVisor" weblate-flags="priority:25">Miło Cię Widzieć - Żółte</string>
+  <string name="Cosmetic.nameplate_binocularsNameplate" weblate-flags="priority:25">Grzybi Patrol</string>
+  <string name="Cosmetic.nameplate_DeadSunsetNameplate" weblate-flags="priority:25">Na Koniec (Dnia)</string>
+  <string name="Cosmetic.skin_Skins14_5skin" weblate-flags="priority:25">Gotowy Przygrzybić</string>
+  <string name="Cosmetic.hat_lny_soupSpoon" weblate-flags="priority:25">Zupa z Elfów i Cebuli</string>
+  <string name="Cosmetic.hat_lny_lantern" weblate-flags="priority:25">Oświetl Nam Drogę</string>
+  <string name="Cosmetic.hat_lny_dancerHead" weblate-flags="priority:25">Pierwszy z Wycieczki</string>
+  <string name="Cosmetic.hat_lny_dancerBody" weblate-flags="priority:25">Utknąłem z Wami w Środku</string>
+  <string name="Cosmetic.hat_lny_dancerTail" weblate-flags="priority:25">Zamykam Wycieczkę</string>
+  <string name="Cosmetic.nameplate_lny_monkey" weblate-flags="priority:25">Rok Małpy</string>
+  <string name="Cosmetic.nameplate_lny_tiger" weblate-flags="priority:25">Rok Tygrysa</string>
+  <string name="Cosmetic.nameplate_lny_horse" weblate-flags="priority:25">Rok Konia</string>
+  <string name="Cosmetic.nameplate_lny_goat" weblate-flags="priority:25">Rok Kozy</string>
+  <string name="Cosmetic.nameplate_lny_rooster" weblate-flags="priority:25">Rok Koguta</string>
+  <string name="Cosmetic.nameplate_lny_snake" weblate-flags="priority:25">Rok Węża</string>
+  <string name="Cosmetic.nameplate_lny_dragon" weblate-flags="priority:25">Rok Smoka</string>
+  <string name="Cosmetic.nameplate_lny_boar" weblate-flags="priority:25">Rok Dzika</string>
+  <string name="Cosmetic.nameplate_lny_dog" weblate-flags="priority:25">Rok Psa</string>
+  <string name="Cosmetic.nameplate_lny_rabbit" weblate-flags="priority:25">Rok Królika</string>
+  <string name="Cosmetic.nameplate_lny_ox" weblate-flags="priority:25">Rok Bawoła</string>
+  <string name="Cosmetic.nameplate_lny_cat" weblate-flags="priority:25">Rok Kota</string>
+  <string name="Cosmetic.nameplate_lny_rat" weblate-flags="priority:25">Rok Szczura</string>
+  <string name="Cosmetic.nameplate_lny_lanterns" weblate-flags="priority:25">Spójrz na te Lampiony</string>
+  <string name="Cosmetic.nameplate_lny_incense" weblate-flags="priority:25">Śliczne Kadzidełka</string>
+  <string name="Cosmetic.skin_lny_dragonDancer" weblate-flags="priority:25">Tańcz, Smoku, Tańcz</string>
+  <string name="Cosmetic.nameplate_lny_beanDragon" weblate-flags="priority:25">Legenda o Fasolowym Smoku</string>
+  <string name="Cosmetic.nameplate_lny_clouds" weblate-flags="priority:25">Ale Klimacik</string>
 </resources>
