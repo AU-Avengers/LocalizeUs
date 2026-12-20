@@ -2641,10 +2641,10 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.hat_shaxx" weblate-flags="priority:25">Hełm Shaxx'a</string>
   <string name="Cosmetic.skin_D2Shaxx" weblate-flags="priority:25">Zbroja Shaxx'a</string>
   <string name="Cosmetic.hat_titan" weblate-flags="priority:25">Hełm Tytana</string>
-  <string name="Cosmetic.hat_warlock" weblate-flags="priority:25">Hełm Warloka</string>
+  <string name="Cosmetic.hat_warlock" weblate-flags="priority:25">Hełm Czarnoksiężnika</string>
   <string name="Cosmetic.hat_hunter" weblate-flags="priority:25">Kaptur Łowcy</string>
   <string name="Cosmetic.skin_D2Titan" weblate-flags="priority:25">Zbroja Tytana</string>
-  <string name="Cosmetic.skin_D2Warlock" weblate-flags="priority:25">Zbroja Warloka</string>
+  <string name="Cosmetic.skin_D2Warlock" weblate-flags="priority:25">Zbroja Czarnoksiężnika</string>
   <string name="Cosmetic.skin_D2Hunter" weblate-flags="priority:25">Zbroja Łowcy</string>
   <string name="Cosmetic.hat_starhorse" weblate-flags="priority:25">Gwiezdny Kuń</string>
   <string name="Cosmetic.hat_savathun" weblate-flags="priority:25">Korona Savathûna</string>
@@ -2815,4 +2815,26 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.skin_lny_dragonDancer" weblate-flags="priority:25">Tańcz, Smoku, Tańcz</string>
   <string name="Cosmetic.nameplate_lny_beanDragon" weblate-flags="priority:25">Legenda o Fasolowym Smoku</string>
   <string name="Cosmetic.nameplate_lny_clouds" weblate-flags="priority:25">Ale Klimacik</string>
+  <string name="Cosmetic.nameplate_lny_redPackets" weblate-flags="priority:25">Niech Pada</string>
+  <string name="Cosmetic.pet_lny_dragon" weblate-flags="priority:25">Niszczyciel Załogi 3000</string>
+  <string name="Cosmetic.hat_lny_ox" weblate-flags="priority:25">Rogi Byka</string>
+  <string name="Cosmetic.hat_lny_dog" weblate-flags="priority:25">Przestań Szczekać</string>
+  <string name="Cosmetic.hat_lny_horse" weblate-flags="priority:25">Dostojna Grzywa</string>
+  <string name="Cosmetic.hat_lny_pig" weblate-flags="priority:25">Wyglądasz jak Świnia</string>
+  <string name="Cosmetic.hat_lny_rat" weblate-flags="priority:25">Szczurze Uszy</string>
+  <string name="Cosmetic.hat_lny_cat" weblate-flags="priority:25">On Miał?</string>
+  <string name="Cosmetic.hat_lny_monkey" weblate-flags="priority:25">Informacje Wlatują i Wylatują</string>
+  <string name="Cosmetic.hat_lny_rooster" weblate-flags="priority:25">Kurczę Gorące</string>
+  <string name="Cosmetic.nameplate_titan" weblate-flags="priority:25">Duma Tytana</string>
+  <string name="Cosmetic.nameplate_warlock" weblate-flags="priority:25">Duma Czarnoksiężnika</string>
+  <string name="Cosmetic.hat_lny_goat" weblate-flags="priority:25">Kozie Uszy</string>
+  <string name="Cosmetic.hat_lny_dragon" weblate-flags="priority:25">Smocze Rogi</string>
+  <string name="Cosmetic.hat_lny_tiger" weblate-flags="priority:25">Ty Gryziesz!</string>
+  <string name="Cosmetic.hat_lny_rabbit" weblate-flags="priority:25">Ale Heca</string>
+  <string name="Cosmetic.visor_lny_rat" weblate-flags="priority:25">Masz Szczurzy Nos</string>
+  <string name="Cosmetic.visor_lny_snake" weblate-flags="priority:25">Ssssssssssss</string>
+  <string name="Cosmetic.visor_lny_pig" weblate-flags="priority:25">No Prosię</string>
+  <string name="Cosmetic.visor_lny_tiger" weblate-flags="priority:25">Dawaj Tygrysku</string>
+  <string name="Cosmetic.visor_lny_dragon" weblate-flags="priority:25">Smocze Wąsy</string>
+  <string name="Cosmetic.nameplate_lny_goldCrewmate" weblate-flags="priority:25">Życz mi Szczęścia</string>
 </resources>
