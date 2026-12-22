@@ -1343,7 +1343,7 @@ Przesłuchaj Załogę.</string>
   <string name="MatchesFoundLabel">Gier Znalezionych!</string>
   <string name="EditLabel">Edytuj</string>
   <string name="VerifyAgeText">Czy ta data urodzenia jest poprawna?</string>
-  <string name="Cosmetic.hat_rabbitEars">Sezon na Króliki</string>
+  <string name="Cosmetic.hat_rabbitEars">Sezon na Kłóliki</string>
   <string name="Cosmetic.hat_starBalloon">Pięć na Pięć</string>
   <string name="Cosmetic.pet_Pip">Pip</string>
   <string name="Cosmetic.pet_Pusheen">Pusheen</string>
@@ -2837,4 +2837,20 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.visor_lny_tiger" weblate-flags="priority:25">Dawaj Tygrysku</string>
   <string name="Cosmetic.visor_lny_dragon" weblate-flags="priority:25">Smocze Wąsy</string>
   <string name="Cosmetic.nameplate_lny_goldCrewmate" weblate-flags="priority:25">Życz mi Szczęścia</string>
+  <string name="Cosmetic.nameplate_lny_goldImpostor" weblate-flags="priority:25">Drogie Nieszczęścia</string>
+  <string name="Cosmetic.nameplate_crewmatesBlue" weblate-flags="priority:25">Odlotowe Ludziki - Niebieskie</string>
+  <string name="Cosmetic.nameplate_crewmatesRed" weblate-flags="priority:25">Odlotowe Ludziki - Czerwone</string>
+  <string name="Cosmetic.nameplate_horseHeaven" weblate-flags="priority:25">Nie Końmy się już</string>
+  <string name="Cosmetic.nameplate_horsemateField" weblate-flags="priority:25">Na Wrzosowisku</string>
+  <string name="Cosmetic.hat_fluffyHat" weblate-flags="priority:25">Czapka Klauna</string>
+  <string name="Cosmetic.hat_topHatMinimate" weblate-flags="priority:25">Kończę 6 Latek</string>
+  <string name="Cosmetic.hat_triplePartyHat" weblate-flags="priority:25">3 za Jednego</string>
+  <string name="Cosmetic.visor_happyMouthNote" weblate-flags="priority:25">Super się Bawię</string>
+  <string name="Cosmetic.visor_thatFace" weblate-flags="priority:25">E L O</string>
+  <string name="Cosmetic.hat_bb1_bunnyBlack" weblate-flags="priority:25">Sezon na Kłóliki - Czarny</string>
+  <string name="Cosmetic.hat_bb1_sunHatGreen" weblate-flags="priority:25">Słoneczko Już Świeci - Miętowe</string>
+  <string name="Cosmetic.hat_bb1_sunHatYellow" weblate-flags="priority:25">Słoneczko Już Świeci - Żółte</string>
+  <string name="Cosmetic.skin_bb1_fungleDress" weblate-flags="priority:25">Wiśniowa Suknia</string>
+  <string name="Cosmetic.nameplate_bb1_disco" weblate-flags="priority:25">Nareszcie...Piątek</string>
+  <string name="Cosmetic.nameplate_bb1_hackerman" weblate-flags="priority:25">Włamanie do Systemu</string>
 </resources>
