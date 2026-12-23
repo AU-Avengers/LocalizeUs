@@ -69,4 +69,18 @@
   <string name="SecLogEntryColorblind">{0} ({1}) مر على المستشعر {2}</string>
   <string name="LogNorth">شمال</string>
   <string name="LogSouthEast">الجنوب الشرقي</string>
+  <string name="LogSouthWest">الجنوب الغربي</string>
+  <string name="EnterName">أدخل الإسم</string>
+  <string name="SwipeCardPleaseInsert">يرجو ادخال البطاقة</string>
+  <string name="SwipeCardPleaseSwipe">يرجو سحب البطاقة</string>
+  <string name="SwipeCardBadRead">قراءة سيئة. يرجو إعادة المحاولة.</string>
+  <string name="SwipeCardTooFast">أسرع من اللازم. يرجو إعادة المحاولة.</string>
+  <string name="SwipeCardTooSlow">أبطأ من اللازم. يرجو إعادة المحاولة.</string>
+  <string name="SwipeCardAccepted">تم القبول. شكرا.</string>
+  <string name="ReactorHoldToStop">إضغط باستمرار لإيقاف الإنصهار</string>
+  <string name="ReactorWaiting">جار إنتظار الطرف الثاني</string>
+  <string name="MeetingWhoIsTitle">من هو المحتال؟</string>
+  <string name="MeetingVotingBegins">التصويت يبدأ في:{0}ثا</string>
+  <string name="MeetingVotingEnds">التصويت ينتهي في: {0} ثا</string>
+  <string name="MeetingVotingResults">نتائج التصويت</string>
 </resources>
