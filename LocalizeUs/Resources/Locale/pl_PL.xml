@@ -2853,4 +2853,7 @@ Na przykład: Jeżeli wybierzesz {b}Zwykły{/b} i {b}Ekspert{/b}, jedynie gracze
   <string name="Cosmetic.skin_bb1_fungleDress" weblate-flags="priority:25">Wiśniowa Suknia</string>
   <string name="Cosmetic.nameplate_bb1_disco" weblate-flags="priority:25">Nareszcie...Piątek</string>
   <string name="Cosmetic.nameplate_bb1_hackerman" weblate-flags="priority:25">Włamanie do Systemu</string>
+  <string name="Cosmetic.nameplate_bb1_ram" weblate-flags="priority:25">Gdy RAM Staje się Droższy</string>
+  <string name="Cosmetic.nameplate_bb1_rave" weblate-flags="priority:25">Co za Impreza</string>
+  <string name="Cosmetic.nameplate_bb1_zen" weblate-flags="priority:25">Łociepanie!</string>
 </resources>
