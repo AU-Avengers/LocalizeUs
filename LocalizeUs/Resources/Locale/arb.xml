@@ -83,4 +83,10 @@
   <string name="MeetingVotingBegins">التصويت يبدأ في:{0}ثا</string>
   <string name="MeetingVotingEnds">التصويت ينتهي في: {0} ثا</string>
   <string name="MeetingVotingResults">نتائج التصويت</string>
+  <string name="MeetingProceeds">جاري الاستمرار في: {0}ثا</string>
+  <string name="MeetingHasVoted">لقد صوت {0}. بقي {1}.</string>
+  <string name="HowToPlayText1">Among Us هي لعبة تعاون و خداع.
+
+اللاعبين إما من أصحاب الطاقم أو محتالين.</string>
+  <string name="HowToPlayText2">إلعب أونلاين مع 4 إلى 15 لاعبين آخرين أو إلعب عبر وايفاي خاص!</string>
 </resources>
