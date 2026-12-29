@@ -54,13 +54,13 @@
   <string name="SwipeCard">سحب البطاقة</string>
   <string name="DownloadData">تحميل المعلومات</string>
   <string name="UploadData">تنزيل المعلومات</string>
-  <string name="EmptyGarbage">اخراج النفايات</string>
-  <string name="FixWiring">تعديل الاسلاك</string>
+  <string name="EmptyGarbage">إخراج النفايات</string>
+  <string name="FixWiring">تعديل الأسلاك</string>
   <string name="DoorsName">الابواب</string>
-  <string name="FixLights">اصلاح الاضواء</string>
-  <string name="FixLightsName">الاضواء</string>
-  <string name="CleanO2Filter">تنظيف تصفيات الاكسجبن</string>
-  <string name="FixComms">Comms مخربة</string>
+  <string name="FixLights">إصلاح الأضواء</string>
+  <string name="FixLightsName">الأضواء</string>
+  <string name="CleanO2Filter">تنظيف تصفيات الأكسجبن</string>
+  <string name="FixComms">الComms مخربة</string>
   <string name="EnterIdCode">ادخل رمز الId</string>
   <string name="BuyBeverage">اشتري مشروبا</string>
   <string name="Victory">الفوز</string>
@@ -89,4 +89,44 @@
 
 اللاعبين إما من أصحاب الطاقم أو محتالين.</string>
   <string name="HowToPlayText2">إلعب أونلاين مع 4 إلى 15 لاعبين آخرين أو إلعب عبر وايفاي خاص!</string>
+  <string name="HowToPlayText43">هل تريد اللعب بأعمال أكثر؟ ربما بسرعة مشي أسرع؟ المزيد من المحتالين؟ كونك مستضيف، يمكن التحكم في الإعدادات. إلزم التأكيد مع اللاعبين الآخرين.</string>
+  <string name="ImpostorDisconnected" weblate-flags="priority:125">المحتال خرج من الإتصال</string>
+  <string name="PickAnomaly">إختر ما هو غير عادي</string>
+  <string name="HowToPlayTextImp1">الهدف: قتل أصحاب الطاقم كلهم.</string>
+  <string name="HowToPlayText81">تدرب باستعمال وضع التدرب!</string>
+  <string name="SettingsGeneral">عام</string>
+  <string name="SettingsControls">التحكم</string>
+  <string name="SettingsSound">الصوت</string>
+  <string name="SettingsData">المعلومات</string>
+  <string name="SettingsMusic">الموسيقى</string>
+  <string name="SettingsOn">مفعل</string>
+  <string name="SettingsOff">غير مفعل</string>
+  <string name="SettingsControlMode">وضع التحكم</string>
+  <string name="SettingsTouchMode">اللمس</string>
+  <string name="SettingsFullscreen">الشاشة الكلية</string>
+  <string name="SettingsLanguage">اللغة</string>
+  <string name="SettingsJoystickSize">الحجم</string>
+  <string name="SettingsMouseMode">الفأرة</string>
+  <string name="SettingsStreamerMode">وضع الستريمر (صانع محتوى مباشر)</string>
+  <string name="NumImpostorsS" weblate-flags="priority:125">يوجد {color=#FF1919FF}محتال واحد{/color} بيننا</string>
+  <string name="NumImpostorsP" weblate-flags="priority:125">يوجد {color=#FF1919FF}{0} محتالين{/color} بيننا</string>
+  <string name="Crewmate" weblate-flags="priority:125">صاحب طاقم</string>
+  <string name="Impostor" weblate-flags="priority:125">محتال</string>
+  <string name="CrewmatesDisconnected" weblate-flags="priority:125">أغلب أصحاب الطاقم
+إنقطعت إتصالاتهم</string>
+  <string name="MatchImpostors" weblate-flags="priority:125">محتالين</string>
+  <string name="GameNumImpostors" weblate-flags="priority:125"># محتالين</string>
+  <string name="GameImpostorLight" weblate-flags="priority:125">رؤية المحتال</string>
+  <string name="GameConfirmImpostor" weblate-flags="priority:125">تأكيد الطرود</string>
+  <string name="StatsImpostorKills" weblate-flags="priority:125">قتلى المحتال:		</string>
+  <string name="ChatRateLimit">أسرع من اللازم. إنتظر {0} ثانية</string>
+  <string name="Tasks">المهام</string>
+  <string name="SettingShort">قصير</string>
+  <string name="SettingMedium">متوسط</string>
+  <string name="SettingLong">طويل</string>
+  <string name="SamplesPress">أنقر للبدأ</string>
+  <string name="SamplesSelect">إختر ما هو غير عادي</string>
+  <string name="SamplesThanks">شكرا!</string>
+  <string name="SamplesComplete">إختبار إنتهى</string>
+  <string name="AstDestroyed">مدمرة: {0}</string>
 </resources>
